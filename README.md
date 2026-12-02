@@ -28,7 +28,10 @@ An educational project on **synthetic data**: measuring user retention with **SQ
 .
 ├── README.md
 ├── cohort_analysis.sql              # SQL script (cleaning, JOIN, aggregation)
-└── cohort_retention_analysis.csv    # SQL query output (42 rows)
+├── cohort_retention_analysis.csv    # SQL query output (42 rows)
+├── cohort_all.png                   # screenshot: all users
+├── cohort_organic.png               # screenshot: organic users
+└── cohort_promo.png                 # screenshot: promo users
 ```
 
 ## 📊 Input data
@@ -93,15 +96,15 @@ Month 0 always equals 100%. Cells that are empty in the user-count table stay em
 
 **All users (Slicer = All)**
 
-![Cohort tables, all users](images/cohort_all.png)
+![Cohort tables, all users](cohort_all.png)
 
 **Organic users (`promo_signup_flag = 0`)**
 
-![Cohort tables, organic users](images/cohort_organic.png)
+![Cohort tables, organic users](cohort_organic.png)
 
 **Promo users (`promo_signup_flag = 1`)**
 
-![Cohort tables, promo users](images/cohort_promo.png)
+![Cohort tables, promo users](cohort_promo.png)
 
 ---
 
