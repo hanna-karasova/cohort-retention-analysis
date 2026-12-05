@@ -1,0 +1,994 @@
+raw_row,employee_id,column,raw_value,cleaned_value,change_type,rule
+2,E1001,city,lviv,Lviv,Standardised,Mapped via reference_tables variants
+2,E1001,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+2,E1001,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+3,E1002,city,REM,Remote,Standardised,Mapped via reference_tables variants
+3,E1002,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+3,E1002,gender,Unknown,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+3,E1002,hire_date,15/10/2017,2017-10-15,Date format,Converted to yyyy-mm-dd
+4,E1003,department_name,MKT,Marketing,Standardised,Mapped via reference_tables variants
+4,E1003,employment_status,inactive,Terminated,Standardised,Mapped via reference_tables variants
+4,E1003,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+4,E1003,hire_date,07/03/2024,2024-03-07,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+4,E1003,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+4,E1003,salary,"48,000",48000,Text to number,Currency text / separators removed
+5,E1004,city,Харків,Kharkiv,Standardised,Mapped via reference_tables variants
+5,E1004,department_name,SALES,Sales,Standardised,Mapped via reference_tables variants
+5,E1004,employment_status,Відпустка,On leave,Standardised,Mapped via reference_tables variants
+5,E1004,hire_date,04.08.2025,2025-08-04,Date format,Converted to yyyy-mm-dd
+5,E1004,salary,"29,000",29000,Text to number,Currency text / separators removed
+6,E1005,city,Одеса,Odesa,Standardised,Mapped via reference_tables variants
+6,E1005,department_name,Information Technology,IT,Standardised,Mapped via reference_tables variants
+6,E1005,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+6,E1005,gender,M,Male,Standardised,Mapped via reference_tables; blank = Not specified
+6,E1005,hire_date,27.12.2021,2021-12-27,Date format,Converted to yyyy-mm-dd
+7,E1006,city,REM,Remote,Standardised,Mapped via reference_tables variants
+7,E1006,department_name,Finanse,Finance,Standardised,Mapped via reference_tables variants
+7,E1006,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+7,E1006,gender,Man,Male,Standardised,Mapped via reference_tables; blank = Not specified
+7,E1006,hire_date,2026/03/29,2026-03-29,Date format,Converted to yyyy-mm-dd
+7,E1006,salary,"54,000",54000,Text to number,Currency text / separators removed
+8,E1007,city,Львів,Lviv,Standardised,Mapped via reference_tables variants
+8,E1007,department_name,Операції,Operations,Standardised,Mapped via reference_tables variants
+8,E1007,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+8,E1007,gender,Ч,Male,Standardised,Mapped via reference_tables; blank = Not specified
+8,E1007,hire_date,2020/10/20,2020-10-20,Date format,Converted to yyyy-mm-dd
+8,E1007,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+8,E1007,salary,"32,000",32000,Text to number,Currency text / separators removed
+9,E1008,city,KYIV,Kyiv,Standardised,Mapped via reference_tables variants
+9,E1008,department_name,legal,Legal,Standardised,Mapped via reference_tables variants
+9,E1008,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+9,E1008,gender,Ж,Female,Standardised,Mapped via reference_tables; blank = Not specified
+9,E1008,hire_date,2020/04/12,2020-04-12,Date format,Converted to yyyy-mm-dd
+10,E1009,city,remote,Remote,Standardised,Mapped via reference_tables variants
+10,E1009,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+10,E1009,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+10,E1009,hire_date,02/05/2024,2024-05-02,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+10,E1009,salary,76 000 грн,76000,Text to number,Currency text / separators removed
+11,E1010,city,Львів,Lviv,Standardised,Mapped via reference_tables variants
+11,E1010,department_name,Юридичний,Legal,Standardised,Mapped via reference_tables variants
+11,E1010,employee_id,E1010,E1010,"Flagged, value kept",ID duplicated - same ID used by different people
+11,E1010,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+11,E1010,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+12,E1011,city,Kiev,Kyiv,Standardised,Mapped via reference_tables variants
+12,E1011,department_name,finance,Finance,Standardised,Mapped via reference_tables variants
+12,E1011,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+12,E1011,gender,,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+12,E1011,hire_date,2021/04/30,2021-04-30,Date format,Converted to yyyy-mm-dd
+12,E1011,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+12,E1011,salary,67 000 грн,67000,Text to number,Currency text / separators removed
+13,E1012,city,KHARKIV,Kharkiv,Standardised,Mapped via reference_tables variants
+13,E1012,department_name,client support,Customer Support,Standardised,Mapped via reference_tables variants
+13,E1012,employment_status,maternity leave,On leave,Standardised,Mapped via reference_tables variants
+13,E1012,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+13,E1012,hire_date,04/15/2023,2023-04-15,Date format,Converted to yyyy-mm-dd
+13,E1012,salary,0,(blank),Cleared,"Invalid salary (zero/negative) set to empty, not guessed"
+14,E1013,department_name,marketing,Marketing,Standardised,Mapped via reference_tables variants
+14,E1013,gender,F,Female,Standardised,Mapped via reference_tables; blank = Not specified
+15,E1014,city,Odessa,Odesa,Standardised,Mapped via reference_tables variants
+15,E1014,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+15,E1014,hire_date,18/10/2024,2024-10-18,Date format,Converted to yyyy-mm-dd
+15,E1014,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+16,E1015,city,Dnepr,Dnipro,Standardised,Mapped via reference_tables variants
+16,E1015,department_name,Sale,Sales,Standardised,Mapped via reference_tables variants
+16,E1015,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+16,E1015,gender,M,Male,Standardised,Mapped via reference_tables; blank = Not specified
+17,E1016,department_name,it,IT,Standardised,Mapped via reference_tables variants
+17,E1016,hire_date,2025/08/07,2025-08-07,Date format,Converted to yyyy-mm-dd
+17,E1016,salary,UAH 56000,56000,Text to number,Currency text / separators removed
+18,E1017,city,dnipro,Dnipro,Standardised,Mapped via reference_tables variants
+18,E1017,department_name,legal,Legal,Standardised,Mapped via reference_tables variants
+18,E1017,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+18,E1017,gender,Ч,Male,Standardised,Mapped via reference_tables; blank = Not specified
+18,E1017,hire_date,05/18/2020,2020-05-18,Date format,Converted to yyyy-mm-dd
+18,E1017,salary,56 000 грн,56000,Text to number,Currency text / separators removed
+19,E1018,department_name,Operational,Operations,Standardised,Mapped via reference_tables variants
+19,E1018,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+19,E1018,hire_date,31/02/2024,(blank),Cleared,Invalid date set to empty
+19,E1018,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+20,E1019,city,kyiv,Kyiv,Standardised,Mapped via reference_tables variants
+20,E1019,department_name,I.T.,IT,Standardised,Mapped via reference_tables variants
+20,E1019,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+21,E1020,city,odesa,Odesa,Standardised,Mapped via reference_tables variants
+21,E1020,department_name,Операції,Operations,Standardised,Mapped via reference_tables variants
+21,E1020,gender,Ж,Female,Standardised,Mapped via reference_tables; blank = Not specified
+21,E1020,hire_date,03/28/2023,2023-03-28,Date format,Converted to yyyy-mm-dd
+21,E1020,salary,UAH 44000,44000,Text to number,Currency text / separators removed
+22,E1021,city,Київ,Kyiv,Standardised,Mapped via reference_tables variants
+22,E1021,department_name,Sales Dept,Sales,Standardised,Mapped via reference_tables variants
+22,E1021,employment_status,Звільнений,Terminated,Standardised,Mapped via reference_tables variants
+22,E1021,gender,,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+22,E1021,hire_date,02/22/2020,2020-02-22,Date format,Converted to yyyy-mm-dd
+23,E1022,city,REM,Remote,Standardised,Mapped via reference_tables variants
+23,E1022,department_name,Operational,Operations,Standardised,Mapped via reference_tables variants
+23,E1022,employment_status,Звільнений,Terminated,Standardised,Mapped via reference_tables variants
+23,E1022,gender,,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+23,E1022,hire_date,2024/04/28,2024-04-28,Date format,Converted to yyyy-mm-dd
+24,E1023,department_name,Ops,Operations,Standardised,Mapped via reference_tables variants
+24,E1023,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+24,E1023,hire_date,04/20/2025,2025-04-20,Date format,Converted to yyyy-mm-dd
+25,E1024,city,Online,Remote,Standardised,Mapped via reference_tables variants
+25,E1024,department_name,CS,Customer Support,Standardised,Mapped via reference_tables variants
+25,E1024,employment_status,terminated,Terminated,Standardised,Mapped via reference_tables variants
+25,E1024,gender,male,Male,Standardised,Mapped via reference_tables; blank = Not specified
+26,E1025,city,Odessa,Odesa,Standardised,Mapped via reference_tables variants
+26,E1025,employment_status,terminated,Terminated,Standardised,Mapped via reference_tables variants
+26,E1025,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+26,E1025,hire_date,30/11/2025,2025-11-30,Date format,Converted to yyyy-mm-dd
+26,E1025,salary,"56,000",56000,Text to number,Currency text / separators removed
+27,E1026,city,kyiv,Kyiv,Standardised,Mapped via reference_tables variants
+27,E1026,department_name,Support,Customer Support,Standardised,Mapped via reference_tables variants
+27,E1026,gender,female,Female,Standardised,Mapped via reference_tables; blank = Not specified
+27,E1026,hire_date,02.02.2025,2025-02-02,Date format,Converted to yyyy-mm-dd
+28,E1027,city,Львів,Lviv,Standardised,Mapped via reference_tables variants
+28,E1027,gender,female,Female,Standardised,Mapped via reference_tables; blank = Not specified
+28,E1027,hire_date,02/03/2018,2018-03-02,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+28,E1027,salary,32 000 грн,32000,Text to number,Currency text / separators removed
+29,E1028,city,REM,Remote,Standardised,Mapped via reference_tables variants
+29,E1028,department_name,Юридичний,Legal,Standardised,Mapped via reference_tables variants
+29,E1028,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+29,E1028,hire_date,05.12.2018,2018-12-05,Date format,Converted to yyyy-mm-dd
+30,E1029,city,Online,Remote,Standardised,Mapped via reference_tables variants
+30,E1029,department_name,Sale,Sales,Standardised,Mapped via reference_tables variants
+30,E1029,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+30,E1029,hire_date,30/06/2016,2016-06-30,Date format,Converted to yyyy-mm-dd
+30,E1029,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+30,E1029,salary,(blank),(blank),"Flagged, value kept",Missing salary left empty
+31,E1030,city,Дніпро,Dnipro,Standardised,Mapped via reference_tables variants
+31,E1030,department_name,ops,Operations,Standardised,Mapped via reference_tables variants
+31,E1030,employment_status,Звільнений,Terminated,Standardised,Mapped via reference_tables variants
+31,E1030,gender,Woman,Female,Standardised,Mapped via reference_tables; blank = Not specified
+31,E1030,hire_date,09/08/2021,2021-08-09,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+32,E1031,city,Львів,Lviv,Standardised,Mapped via reference_tables variants
+32,E1031,department_name,Human Resources,HR,Standardised,Mapped via reference_tables variants
+32,E1031,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+32,E1031,hire_date,2020/07/21,2020-07-21,Date format,Converted to yyyy-mm-dd
+33,E1032,city,DNIPRO,Dnipro,Standardised,Mapped via reference_tables variants
+33,E1032,department_name,Marketng,Marketing,Standardised,Mapped via reference_tables variants
+33,E1032,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+33,E1032,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+33,E1032,hire_date,12/13/2016,2016-12-13,Date format,Converted to yyyy-mm-dd
+33,E1032,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+34,E1033,city,Lwow,Lviv,Standardised,Mapped via reference_tables variants
+34,E1033,department_id,D08,D01,Filled / corrected,ID/name conflict resolved by job_title
+34,E1033,department_name,sales,Sales,Corrected,ID/name conflict resolved by job_title
+34,E1033,employment_status,terminated,Terminated,Standardised,Mapped via reference_tables variants
+34,E1033,gender,Ж,Female,Standardised,Mapped via reference_tables; blank = Not specified
+34,E1033,hire_date,25/10/2016,2016-10-25,Date format,Converted to yyyy-mm-dd
+34,E1033,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+35,E1034,department_name,Операції,Operations,Standardised,Mapped via reference_tables variants
+35,E1034,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+35,E1034,gender,Ж,Female,Standardised,Mapped via reference_tables; blank = Not specified
+35,E1034,hire_date,2025/01/06,2025-01-06,Date format,Converted to yyyy-mm-dd
+35,E1034,salary,UAH 31000,31000,Text to number,Currency text / separators removed
+36,E1035,city,Lwow,Lviv,Standardised,Mapped via reference_tables variants
+36,E1035,employment_status,maternity leave,On leave,Standardised,Mapped via reference_tables variants
+36,E1035,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+36,E1035,hire_date,30/12/2025,2025-12-30,Date format,Converted to yyyy-mm-dd
+36,E1035,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+36,E1035,salary,"83,000",83000,Text to number,Currency text / separators removed
+37,E1036,city,lviv,Lviv,Standardised,Mapped via reference_tables variants
+37,E1036,department_name,Підтримка,Customer Support,Standardised,Mapped via reference_tables variants
+37,E1036,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+37,E1036,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+37,E1036,hire_date,2024/09/20,2024-09-20,Date format,Converted to yyyy-mm-dd
+38,E1037,city,Одеса,Odesa,Standardised,Mapped via reference_tables variants
+38,E1037,department_name,Information Technology,IT,Standardised,Mapped via reference_tables variants
+38,E1037,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+38,E1037,hire_date,17.09.2017,2017-09-17,Date format,Converted to yyyy-mm-dd
+38,E1037,salary,66 000 грн,66000,Text to number,Currency text / separators removed
+39,E1038,city,Київ,Kyiv,Standardised,Mapped via reference_tables variants
+39,E1038,department_name,People,HR,Standardised,Mapped via reference_tables variants
+39,E1038,gender,Ж,Female,Standardised,Mapped via reference_tables; blank = Not specified
+39,E1038,hire_date,2025/11/16,2025-11-16,Date format,Converted to yyyy-mm-dd
+39,E1038,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+40,E1039,department_name,Юридичний,Legal,Standardised,Mapped via reference_tables variants
+40,E1039,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+40,E1039,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+40,E1039,hire_date,22/01/2019,2019-01-22,Date format,Converted to yyyy-mm-dd
+40,E1039,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+40,E1039,salary,32 000 грн,32000,Text to number,Currency text / separators removed
+41,E1040,city,Дніпро,Dnipro,Standardised,Mapped via reference_tables variants
+41,E1040,department_name,People,HR,Standardised,Mapped via reference_tables variants
+41,E1040,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+41,E1040,gender,Woman,Female,Standardised,Mapped via reference_tables; blank = Not specified
+42,E1041,department_name,Support,Customer Support,Standardised,Mapped via reference_tables variants
+42,E1041,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+42,E1041,gender,male,Male,Standardised,Mapped via reference_tables; blank = Not specified
+42,E1041,hire_date,30/04/2025,2025-04-30,Date format,Converted to yyyy-mm-dd
+42,E1041,salary,UAH 30000,30000,Text to number,Currency text / separators removed
+43,E1042,city,Odessa,Odesa,Standardised,Mapped via reference_tables variants
+43,E1042,department_name,Sales Dept,Sales,Standardised,Mapped via reference_tables variants
+43,E1042,employment_status,on leave,On leave,Standardised,Mapped via reference_tables variants
+43,E1042,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+44,E1043,city,dnipro,Dnipro,Standardised,Mapped via reference_tables variants
+44,E1043,gender,,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+44,E1043,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+44,E1043,salary,-40506,(blank),Cleared,"Invalid salary (zero/negative) set to empty, not guessed"
+45,E1044,city,DNIPRO,Dnipro,Standardised,Mapped via reference_tables variants
+45,E1044,department_name,Information Technology,IT,Standardised,Mapped via reference_tables variants
+45,E1044,hire_date,2019/05/20,2019-05-20,Date format,Converted to yyyy-mm-dd
+46,E1010,city,Київ,Kyiv,Standardised,Mapped via reference_tables variants
+46,E1010,department_name,People,HR,Standardised,Mapped via reference_tables variants
+46,E1010,employee_id,E1010,E1010,"Flagged, value kept",ID duplicated - same ID used by different people
+46,E1010,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+46,E1010,gender,,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+46,E1010,hire_date,23/01/2020,2020-01-23,Date format,Converted to yyyy-mm-dd
+46,E1010,salary,UAH 46000,46000,Text to number,Currency text / separators removed
+47,E1010,city,DNIPRO,Dnipro,Standardised,Mapped via reference_tables variants
+47,E1010,department_name,CS,Customer Support,Standardised,Mapped via reference_tables variants
+47,E1010,employee_id,E1010,E1010,"Flagged, value kept",ID duplicated - same ID used by different people
+47,E1010,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+47,E1010,gender,Ч,Male,Standardised,Mapped via reference_tables; blank = Not specified
+47,E1010,hire_date,20.01.2021,2021-01-20,Date format,Converted to yyyy-mm-dd
+48,E1047,department_name,Ops,Operations,Standardised,Mapped via reference_tables variants
+48,E1047,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+48,E1047,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+48,E1047,hire_date,09/07/2022,2022-07-09,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+48,E1047,salary,"56,000",56000,Text to number,Currency text / separators removed
+49,E1048,city,Віддалено,Remote,Standardised,Mapped via reference_tables variants
+49,E1048,employment_status,terminated,Terminated,Standardised,Mapped via reference_tables variants
+49,E1048,gender,M,Male,Standardised,Mapped via reference_tables; blank = Not specified
+49,E1048,hire_date,01/16/2017,2017-01-16,Date format,Converted to yyyy-mm-dd
+49,E1048,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+49,E1048,salary,UAH 62000,62000,Text to number,Currency text / separators removed
+50,E1049,city,dnipro,Dnipro,Standardised,Mapped via reference_tables variants
+50,E1049,department_name,Finanse,Finance,Standardised,Mapped via reference_tables variants
+50,E1049,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+50,E1049,gender,Unknown,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+50,E1049,hire_date,02/01/2021,2021-01-02,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+50,E1049,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+50,E1049,salary,"34,000",34000,Text to number,Currency text / separators removed
+51,E1050,city,KYIV,Kyiv,Standardised,Mapped via reference_tables variants
+51,E1050,department_name,marketing,Marketing,Standardised,Mapped via reference_tables variants
+51,E1050,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+51,E1050,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+51,E1050,hire_date,2019/02/06,2019-02-06,Date format,Converted to yyyy-mm-dd
+51,E1050,salary,45 000 грн,45000,Text to number,Currency text / separators removed
+52,E1051,city,lviv,Lviv,Standardised,Mapped via reference_tables variants
+52,E1051,department_name,legal,Legal,Standardised,Mapped via reference_tables variants
+52,E1051,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+52,E1051,gender,male,Male,Standardised,Mapped via reference_tables; blank = Not specified
+52,E1051,hire_date,2016/08/11,2016-08-11,Date format,Converted to yyyy-mm-dd
+52,E1051,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+52,E1051,salary,38 000 грн,38000,Text to number,Currency text / separators removed
+53,E1052,city,Дніпро,Dnipro,Standardised,Mapped via reference_tables variants
+53,E1052,employment_status,maternity leave,On leave,Standardised,Mapped via reference_tables variants
+53,E1052,salary,"26,000",26000,Text to number,Currency text / separators removed
+54,E1053,city,Lwow,Lviv,Standardised,Mapped via reference_tables variants
+54,E1053,department_name,Відділ продажів,Sales,Standardised,Mapped via reference_tables variants
+54,E1053,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+54,E1053,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+54,E1053,hire_date,2020/08/31,2020-08-31,Date format,Converted to yyyy-mm-dd
+55,E1054,city,Dnepr,Dnipro,Standardised,Mapped via reference_tables variants
+55,E1054,department_name,client support,Customer Support,Standardised,Mapped via reference_tables variants
+55,E1054,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+55,E1054,gender,M,Male,Standardised,Mapped via reference_tables; blank = Not specified
+55,E1054,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+56,E1055,city,kharkiv,Kharkiv,Standardised,Mapped via reference_tables variants
+56,E1055,department_id,(blank),D06,Filled / corrected,Blank id filled from department_name
+56,E1055,department_name,ops,Operations,Standardised,Mapped via reference_tables variants
+56,E1055,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+56,E1055,gender,Woman,Female,Standardised,Mapped via reference_tables; blank = Not specified
+56,E1055,hire_date,08/06/2018,2018-06-08,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+56,E1055,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+56,E1055,salary,UAH 33000,33000,Text to number,Currency text / separators removed
+57,E1056,department_name,sales,Sales,Standardised,Mapped via reference_tables variants
+57,E1056,gender,,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+57,E1056,hire_date,03/09/2026,2026-09-03,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+57,E1056,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+57,E1056,salary,40 000 грн,40000,Text to number,Currency text / separators removed
+58,E1057,city,DNIPRO,Dnipro,Standardised,Mapped via reference_tables variants
+58,E1057,department_name,MKT,Marketing,Standardised,Mapped via reference_tables variants
+58,E1057,hire_date,15/07/2021,2021-07-15,Date format,Converted to yyyy-mm-dd
+58,E1057,salary,"34,000",34000,Text to number,Currency text / separators removed
+59,E1058,department_name,CS,Customer Support,Standardised,Mapped via reference_tables variants
+59,E1058,employment_status,on leave,On leave,Standardised,Mapped via reference_tables variants
+59,E1058,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+59,E1058,hire_date,07/29/2024,2024-07-29,Date format,Converted to yyyy-mm-dd
+59,E1058,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+60,E1059,city,lviv,Lviv,Standardised,Mapped via reference_tables variants
+60,E1059,department_name,Tech,IT,Standardised,Mapped via reference_tables variants
+60,E1059,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+60,E1059,hire_date,09/27/2019,2019-09-27,Date format,Converted to yyyy-mm-dd
+60,E1059,salary,UAH 59000,59000,Text to number,Currency text / separators removed
+61,E1060,city,Online,Remote,Standardised,Mapped via reference_tables variants
+61,E1060,department_name,People,HR,Standardised,Mapped via reference_tables variants
+61,E1060,employment_status,maternity leave,On leave,Standardised,Mapped via reference_tables variants
+61,E1060,hire_date,2020/07/13,2020-07-13,Date format,Converted to yyyy-mm-dd
+62,E1061,city,Харків,Kharkiv,Standardised,Mapped via reference_tables variants
+62,E1061,department_name,hr,HR,Standardised,Mapped via reference_tables variants
+62,E1061,gender,Ч,Male,Standardised,Mapped via reference_tables; blank = Not specified
+62,E1061,hire_date,05/27/2026,2026-05-27,Date format,Converted to yyyy-mm-dd
+62,E1061,salary,"62,000",62000,Text to number,Currency text / separators removed
+63,E1062,city,REM,Remote,Standardised,Mapped via reference_tables variants
+63,E1062,department_name,Відділ продажів,Sales,Standardised,Mapped via reference_tables variants
+63,E1062,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+63,E1062,gender,Ж,Female,Standardised,Mapped via reference_tables; blank = Not specified
+63,E1062,hire_date,26.04.2017,2017-04-26,Date format,Converted to yyyy-mm-dd
+64,E1063,city,dnipro,Dnipro,Standardised,Mapped via reference_tables variants
+64,E1063,department_name,Операції,Operations,Standardised,Mapped via reference_tables variants
+64,E1063,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+64,E1063,hire_date,10.11.2025,2025-11-10,Date format,Converted to yyyy-mm-dd
+65,E1064,city,Київ,Kyiv,Standardised,Mapped via reference_tables variants
+65,E1064,department_name,H.R.,HR,Standardised,Mapped via reference_tables variants
+65,E1064,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+65,E1064,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+65,E1064,hire_date,31/08/2017,2017-08-31,Date format,Converted to yyyy-mm-dd
+65,E1064,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+66,E1065,city,Дніпро,Dnipro,Standardised,Mapped via reference_tables variants
+66,E1065,department_name,H.R.,HR,Standardised,Mapped via reference_tables variants
+66,E1065,employment_status,inactive,Terminated,Standardised,Mapped via reference_tables variants
+66,E1065,gender,male,Male,Standardised,Mapped via reference_tables; blank = Not specified
+66,E1065,salary,31 000 грн,31000,Text to number,Currency text / separators removed
+67,E1066,city,Київ,Kyiv,Standardised,Mapped via reference_tables variants
+67,E1066,department_name,hr,HR,Standardised,Mapped via reference_tables variants
+67,E1066,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+67,E1066,salary,0,(blank),Cleared,"Invalid salary (zero/negative) set to empty, not guessed"
+68,E1067,city,Kiev,Kyiv,Standardised,Mapped via reference_tables variants
+68,E1067,department_name,client support,Customer Support,Standardised,Mapped via reference_tables variants
+68,E1067,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+68,E1067,gender,Ч,Male,Standardised,Mapped via reference_tables; blank = Not specified
+68,E1067,hire_date,2019/09/07,2019-09-07,Date format,Converted to yyyy-mm-dd
+69,E1068,city,lviv,Lviv,Standardised,Mapped via reference_tables variants
+69,E1068,employment_status,Відпустка,On leave,Standardised,Mapped via reference_tables variants
+69,E1068,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+69,E1068,salary,UAH 36000,36000,Text to number,Currency text / separators removed
+70,E1069,city,kyiv,Kyiv,Standardised,Mapped via reference_tables variants
+70,E1069,gender,M,Male,Standardised,Mapped via reference_tables; blank = Not specified
+70,E1069,hire_date,24.08.2023,2023-08-24,Date format,Converted to yyyy-mm-dd
+71,E1070,city,DNIPRO,Dnipro,Standardised,Mapped via reference_tables variants
+71,E1070,department_name,Операції,Operations,Standardised,Mapped via reference_tables variants
+71,E1070,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+71,E1070,gender,Unknown,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+71,E1070,hire_date,08/02/2016,2016-02-08,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+71,E1070,salary,UAH 42000,42000,Text to number,Currency text / separators removed
+72,E1071,city,Online,Remote,Standardised,Mapped via reference_tables variants
+72,E1071,department_name,SALES,Sales,Standardised,Mapped via reference_tables variants
+72,E1071,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+72,E1071,gender,male,Male,Standardised,Mapped via reference_tables; blank = Not specified
+72,E1071,hire_date,2020/04/11,2020-04-11,Date format,Converted to yyyy-mm-dd
+72,E1071,salary,UAH 36000,36000,Text to number,Currency text / separators removed
+73,E1072,city,Online,Remote,Standardised,Mapped via reference_tables variants
+73,E1072,department_name,Юридичний,Legal,Standardised,Mapped via reference_tables variants
+73,E1072,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+73,E1072,gender,M,Male,Standardised,Mapped via reference_tables; blank = Not specified
+73,E1072,hire_date,05/04/2025,2025-04-05,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+74,E1073,city,remote,Remote,Standardised,Mapped via reference_tables variants
+74,E1073,department_name,marketing,Marketing,Standardised,Mapped via reference_tables variants
+74,E1073,gender,Unknown,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+74,E1073,hire_date,2016/05/16,2016-05-16,Date format,Converted to yyyy-mm-dd
+74,E1073,salary,"38,000",38000,Text to number,Currency text / separators removed
+75,E1074,city,LVIV,Lviv,Standardised,Mapped via reference_tables variants
+75,E1074,department_name,Юридичний,Legal,Standardised,Mapped via reference_tables variants
+75,E1074,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+75,E1074,gender,female,Female,Standardised,Mapped via reference_tables; blank = Not specified
+75,E1074,hire_date,21.01.2019,2019-01-21,Date format,Converted to yyyy-mm-dd
+76,E1075,city,dnipro,Dnipro,Standardised,Mapped via reference_tables variants
+76,E1075,department_name,CS,Customer Support,Standardised,Mapped via reference_tables variants
+76,E1075,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+76,E1075,hire_date,12/11/2024,2024-11-12,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+77,E1076,city,KHARKIV,Kharkiv,Standardised,Mapped via reference_tables variants
+77,E1076,department_name,MKT,Marketing,Standardised,Mapped via reference_tables variants
+77,E1076,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+77,E1076,gender,male,Male,Standardised,Mapped via reference_tables; blank = Not specified
+77,E1076,hire_date,2025/11/30,2025-11-30,Date format,Converted to yyyy-mm-dd
+77,E1076,salary,UAH 30000,30000,Text to number,Currency text / separators removed
+78,E1077,city,Віддалено,Remote,Standardised,Mapped via reference_tables variants
+78,E1077,department_name,Операції,Operations,Standardised,Mapped via reference_tables variants
+78,E1077,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+78,E1077,gender,M,Male,Standardised,Mapped via reference_tables; blank = Not specified
+78,E1077,hire_date,not a date,(blank),Cleared,Invalid date set to empty
+78,E1077,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+79,E1078,city,Kharkov,Kharkiv,Standardised,Mapped via reference_tables variants
+79,E1078,department_name,H.R.,HR,Standardised,Mapped via reference_tables variants
+79,E1078,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+79,E1078,gender,Unknown,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+79,E1078,salary,UAH 37000,37000,Text to number,Currency text / separators removed
+80,E1079,department_name,it,IT,Standardised,Mapped via reference_tables variants
+80,E1079,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+80,E1079,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+81,E1080,city,kyiv,Kyiv,Standardised,Mapped via reference_tables variants
+81,E1080,department_name,Operational,Operations,Standardised,Mapped via reference_tables variants
+81,E1080,employment_status,terminated,Terminated,Standardised,Mapped via reference_tables variants
+81,E1080,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+81,E1080,hire_date,20.03.2022,2022-03-20,Date format,Converted to yyyy-mm-dd
+82,E1081,city,odesa,Odesa,Standardised,Mapped via reference_tables variants
+82,E1081,department_name,hr,HR,Standardised,Mapped via reference_tables variants
+82,E1081,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+82,E1081,hire_date,15.04.2016,2016-04-15,Date format,Converted to yyyy-mm-dd
+83,E1082,city,ODESA,Odesa,Standardised,Mapped via reference_tables variants
+83,E1082,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+83,E1082,hire_date,01/10/2021,2021-10-01,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+84,E1083,city,Віддалено,Remote,Standardised,Mapped via reference_tables variants
+84,E1083,department_name,it,IT,Standardised,Mapped via reference_tables variants
+84,E1083,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+84,E1083,salary,UAH 56000,56000,Text to number,Currency text / separators removed
+85,E1084,city,Київ,Kyiv,Standardised,Mapped via reference_tables variants
+85,E1084,department_id,D03,D08,Filled / corrected,ID/name conflict resolved by job_title
+85,E1084,department_name,Legl,Legal,Corrected,ID/name conflict resolved by job_title
+85,E1084,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+85,E1084,gender,female,Female,Standardised,Mapped via reference_tables; blank = Not specified
+85,E1084,hire_date,2022/09/12,2022-09-12,Date format,Converted to yyyy-mm-dd
+85,E1084,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+86,E1085,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+86,E1085,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+86,E1085,hire_date,31/01/2021,2021-01-31,Date format,Converted to yyyy-mm-dd
+86,E1085,salary,UAH 72000,72000,Text to number,Currency text / separators removed
+87,E1086,city,Lwow,Lviv,Standardised,Mapped via reference_tables variants
+87,E1086,department_name,Information Technology,IT,Standardised,Mapped via reference_tables variants
+87,E1086,gender,,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+87,E1086,hire_date,05/07/2024,2024-07-05,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+88,E1087,city,REM,Remote,Standardised,Mapped via reference_tables variants
+88,E1087,department_name,I.T.,IT,Standardised,Mapped via reference_tables variants
+88,E1087,gender,female,Female,Standardised,Mapped via reference_tables; blank = Not specified
+88,E1087,hire_date,2019/03/24,2019-03-24,Date format,Converted to yyyy-mm-dd
+89,E1088,city,Online,Remote,Standardised,Mapped via reference_tables variants
+89,E1088,department_name,it,IT,Standardised,Mapped via reference_tables variants
+89,E1088,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+89,E1088,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+89,E1088,hire_date,19/01/2025,2025-01-19,Date format,Converted to yyyy-mm-dd
+89,E1088,salary,"74,000",74000,Text to number,Currency text / separators removed
+90,E1089,department_name,Operational,Operations,Standardised,Mapped via reference_tables variants
+90,E1089,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+90,E1089,gender,Unknown,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+90,E1089,hire_date,05/02/2026,2026-02-05,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+91,E1090,city,Kiev,Kyiv,Standardised,Mapped via reference_tables variants
+91,E1090,department_name,Підтримка,Customer Support,Standardised,Mapped via reference_tables variants
+91,E1090,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+91,E1090,gender,Ж,Female,Standardised,Mapped via reference_tables; blank = Not specified
+91,E1090,hire_date,20/03/2020,2020-03-20,Date format,Converted to yyyy-mm-dd
+92,E1091,city,Київ,Kyiv,Standardised,Mapped via reference_tables variants
+92,E1091,department_name,Human Resources,HR,Standardised,Mapped via reference_tables variants
+92,E1091,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+92,E1091,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+92,E1091,hire_date,02/10/2020,2020-10-02,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+92,E1091,salary,"40,000",40000,Text to number,Currency text / separators removed
+93,E1092,city,Одеса,Odesa,Standardised,Mapped via reference_tables variants
+93,E1092,department_name,Finanse,Finance,Standardised,Mapped via reference_tables variants
+93,E1092,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+93,E1092,gender,M,Male,Standardised,Mapped via reference_tables; blank = Not specified
+93,E1092,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+93,E1092,salary,UAH 54000,54000,Text to number,Currency text / separators removed
+94,E1093,city,Lwow,Lviv,Standardised,Mapped via reference_tables variants
+94,E1093,department_name,sales,Sales,Standardised,Mapped via reference_tables variants
+94,E1093,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+94,E1093,gender,Ж,Female,Standardised,Mapped via reference_tables; blank = Not specified
+94,E1093,hire_date,20.12.2017,2017-12-20,Date format,Converted to yyyy-mm-dd
+94,E1093,salary,UAH 28000,28000,Text to number,Currency text / separators removed
+95,E1094,city,dnipro,Dnipro,Standardised,Mapped via reference_tables variants
+95,E1094,department_name,Information Technology,IT,Standardised,Mapped via reference_tables variants
+95,E1094,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+95,E1094,hire_date,06/06/2022,2022-06-06,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+95,E1094,salary,"41,000",41000,Text to number,Currency text / separators removed
+96,E1095,city,Харків,Kharkiv,Standardised,Mapped via reference_tables variants
+96,E1095,department_name,Human Resources,HR,Standardised,Mapped via reference_tables variants
+96,E1095,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+96,E1095,hire_date,2020/06/28,2020-06-28,Date format,Converted to yyyy-mm-dd
+97,E1096,city,lviv,Lviv,Standardised,Mapped via reference_tables variants
+97,E1096,department_name,Support,Customer Support,Standardised,Mapped via reference_tables variants
+97,E1096,employment_status,terminated,Terminated,Standardised,Mapped via reference_tables variants
+97,E1096,gender,Woman,Female,Standardised,Mapped via reference_tables; blank = Not specified
+97,E1096,hire_date,12/02/2019,2019-02-12,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+97,E1096,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+97,E1096,salary,38 000 грн,38000,Text to number,Currency text / separators removed
+98,E1097,city,Lwow,Lviv,Standardised,Mapped via reference_tables variants
+98,E1097,department_name,SALES,Sales,Standardised,Mapped via reference_tables variants
+98,E1097,employment_status,sick leave,On leave,Standardised,Mapped via reference_tables variants
+98,E1097,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+98,E1097,hire_date,16/01/2023,2023-01-16,Date format,Converted to yyyy-mm-dd
+98,E1097,salary,52 000 грн,52000,Text to number,Currency text / separators removed
+99,E1098,city,REM,Remote,Standardised,Mapped via reference_tables variants
+99,E1098,department_name,I.T.,IT,Standardised,Mapped via reference_tables variants
+99,E1098,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+99,E1098,hire_date,2019/12/12,2019-12-12,Date format,Converted to yyyy-mm-dd
+99,E1098,salary,"50,000",50000,Text to number,Currency text / separators removed
+100,E1099,city,ODESA,Odesa,Standardised,Mapped via reference_tables variants
+100,E1099,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+100,E1099,gender,Ж,Female,Standardised,Mapped via reference_tables; blank = Not specified
+100,E1099,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+100,E1099,salary,UAH 54000,54000,Text to number,Currency text / separators removed
+101,E1100,city,kyiv,Kyiv,Standardised,Mapped via reference_tables variants
+101,E1100,department_name,People,HR,Standardised,Mapped via reference_tables variants
+101,E1100,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+101,E1100,hire_date,31.03.2023,2023-03-31,Date format,Converted to yyyy-mm-dd
+102,E1101,city,odesa,Odesa,Standardised,Mapped via reference_tables variants
+102,E1101,department_name,Legl,Legal,Standardised,Mapped via reference_tables variants
+102,E1101,hire_date,11/06/2024,2024-06-11,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+103,E10A2,city,Одеса,Odesa,Standardised,Mapped via reference_tables variants
+103,E10A2,department_name,Tech,IT,Standardised,Mapped via reference_tables variants
+103,E10A2,employee_id,E10A2,E10A2,"Flagged, value kept",ID invalid - suggested ID E1102
+103,E10A2,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+103,E10A2,gender,Unknown,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+103,E10A2,hire_date,08/02/2017,2017-02-08,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+104,E1103,city,Харків,Kharkiv,Standardised,Mapped via reference_tables variants
+104,E1103,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+104,E1103,hire_date,2024/04/14,2024-04-14,Date format,Converted to yyyy-mm-dd
+105,E1104,city,Lwow,Lviv,Standardised,Mapped via reference_tables variants
+105,E1104,department_name,Human Resources,HR,Standardised,Mapped via reference_tables variants
+105,E1104,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+105,E1104,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+105,E1104,salary,55 000 грн,55000,Text to number,Currency text / separators removed
+106,E1105,city,Kharkov,Kharkiv,Standardised,Mapped via reference_tables variants
+106,E1105,department_name,SALES,Sales,Standardised,Mapped via reference_tables variants
+106,E1105,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+106,E1105,gender,male,Male,Standardised,Mapped via reference_tables; blank = Not specified
+106,E1105,hire_date,27/06/2016,2016-06-27,Date format,Converted to yyyy-mm-dd
+106,E1105,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+106,E1105,salary,39 000 грн,39000,Text to number,Currency text / separators removed
+107,E1106,city,kharkiv,Kharkiv,Standardised,Mapped via reference_tables variants
+107,E1106,department_name,Операції,Operations,Standardised,Mapped via reference_tables variants
+107,E1106,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+107,E1106,gender,Ж,Female,Standardised,Mapped via reference_tables; blank = Not specified
+107,E1106,hire_date,25/05/2022,2022-05-25,Date format,Converted to yyyy-mm-dd
+107,E1106,salary,"45,000",45000,Text to number,Currency text / separators removed
+108,E1107,city,Львів,Lviv,Standardised,Mapped via reference_tables variants
+108,E1107,department_name,Tech,IT,Standardised,Mapped via reference_tables variants
+108,E1107,hire_date,2017/02/24,2017-02-24,Date format,Converted to yyyy-mm-dd
+108,E1107,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+108,E1107,salary,"60,000",60000,Text to number,Currency text / separators removed
+109,E1108,department_name,CS,Customer Support,Standardised,Mapped via reference_tables variants
+109,E1108,employment_status,inactive,Terminated,Standardised,Mapped via reference_tables variants
+109,E1108,gender,Ж,Female,Standardised,Mapped via reference_tables; blank = Not specified
+109,E1108,salary,UAH 51000,51000,Text to number,Currency text / separators removed
+110,E1109,department_name,it,IT,Standardised,Mapped via reference_tables variants
+110,E1109,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+110,E1109,gender,M,Male,Standardised,Mapped via reference_tables; blank = Not specified
+110,E1109,hire_date,15.11.2024,2024-11-15,Date format,Converted to yyyy-mm-dd
+111,E1110,city,Віддалено,Remote,Standardised,Mapped via reference_tables variants
+111,E1110,department_name,Law,Legal,Standardised,Mapped via reference_tables variants
+111,E1110,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+111,E1110,hire_date,2022/02/25,2022-02-25,Date format,Converted to yyyy-mm-dd
+111,E1110,salary,44 000 грн,44000,Text to number,Currency text / separators removed
+112,E1111,city,KYIV,Kyiv,Standardised,Mapped via reference_tables variants
+112,E1111,department_name,Support,Customer Support,Standardised,Mapped via reference_tables variants
+112,E1111,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+112,E1111,hire_date,20/05/2025,2025-05-20,Date format,Converted to yyyy-mm-dd
+112,E1111,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+112,E1111,salary,UAH 54000,54000,Text to number,Currency text / separators removed
+113,E1112,city,REM,Remote,Standardised,Mapped via reference_tables variants
+113,E1112,department_name,Operational,Operations,Standardised,Mapped via reference_tables variants
+113,E1112,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+113,E1112,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+113,E1112,salary,UAH 26000,26000,Text to number,Currency text / separators removed
+114,E1113,city,Dnepr,Dnipro,Standardised,Mapped via reference_tables variants
+114,E1113,department_name,Legl,Legal,Standardised,Mapped via reference_tables variants
+114,E1113,gender,male,Male,Standardised,Mapped via reference_tables; blank = Not specified
+114,E1113,salary,"68,000",68000,Text to number,Currency text / separators removed
+115,E1114,city,kyiv,Kyiv,Standardised,Mapped via reference_tables variants
+115,E1114,department_name,CS,Customer Support,Standardised,Mapped via reference_tables variants
+115,E1114,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+115,E1114,gender,Man,Male,Standardised,Mapped via reference_tables; blank = Not specified
+115,E1114,hire_date,19/10/2023,2023-10-19,Date format,Converted to yyyy-mm-dd
+116,E1115,city,Одеса,Odesa,Standardised,Mapped via reference_tables variants
+116,E1115,department_name,Sale,Sales,Standardised,Mapped via reference_tables variants
+116,E1115,employment_status,Відпустка,On leave,Standardised,Mapped via reference_tables variants
+116,E1115,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+116,E1115,hire_date,12/10/2021,2021-10-12,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+116,E1115,salary,"41,000",41000,Text to number,Currency text / separators removed
+117,E1116,city,odesa,Odesa,Standardised,Mapped via reference_tables variants
+117,E1116,department_name,Відділ продажів,Sales,Standardised,Mapped via reference_tables variants
+117,E1116,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+117,E1116,gender,Ч,Male,Standardised,Mapped via reference_tables; blank = Not specified
+117,E1116,hire_date,26/06/2020,2020-06-26,Date format,Converted to yyyy-mm-dd
+117,E1116,salary,"43,000",43000,Text to number,Currency text / separators removed
+118,E1117,city,kharkiv,Kharkiv,Standardised,Mapped via reference_tables variants
+118,E1117,department_name,Tech,IT,Standardised,Mapped via reference_tables variants
+118,E1117,gender,male,Male,Standardised,Mapped via reference_tables; blank = Not specified
+118,E1117,hire_date,2018/01/09,2018-01-09,Date format,Converted to yyyy-mm-dd
+119,E1118,city,Одеса,Odesa,Standardised,Mapped via reference_tables variants
+119,E1118,department_name,Відділ продажів,Sales,Standardised,Mapped via reference_tables variants
+119,E1118,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+119,E1118,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+119,E1118,hire_date,06/22/2016,2016-06-22,Date format,Converted to yyyy-mm-dd
+119,E1118,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+119,E1118,salary,(blank),(blank),"Flagged, value kept",Missing salary left empty
+120,E1119,city,remote,Remote,Standardised,Mapped via reference_tables variants
+120,E1119,hire_date,24/10/2022,2022-10-24,Date format,Converted to yyyy-mm-dd
+121,E1120,city,Dnepr,Dnipro,Standardised,Mapped via reference_tables variants
+121,E1120,department_name,FIN,Finance,Standardised,Mapped via reference_tables variants
+121,E1120,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+121,E1120,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+121,E1120,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+121,E1120,salary,"29,000",29000,Text to number,Currency text / separators removed
+122,E1121,city,LVIV,Lviv,Standardised,Mapped via reference_tables variants
+122,E1121,department_name,Human Resources,HR,Standardised,Mapped via reference_tables variants
+122,E1121,employment_status,terminated,Terminated,Standardised,Mapped via reference_tables variants
+122,E1121,gender,female,Female,Standardised,Mapped via reference_tables; blank = Not specified
+122,E1121,hire_date,04/27/2017,2017-04-27,Date format,Converted to yyyy-mm-dd
+122,E1121,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+122,E1121,salary,UAH 41000,41000,Text to number,Currency text / separators removed
+123,E1122,city,Львів,Lviv,Standardised,Mapped via reference_tables variants
+123,E1122,department_name,Юридичний,Legal,Standardised,Mapped via reference_tables variants
+123,E1122,gender,Woman,Female,Standardised,Mapped via reference_tables; blank = Not specified
+123,E1122,hire_date,06/25/2025,2025-06-25,Date format,Converted to yyyy-mm-dd
+123,E1122,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+124,E1123,city,LVIV,Lviv,Standardised,Mapped via reference_tables variants
+124,E1123,department_name,Information Technology,IT,Standardised,Mapped via reference_tables variants
+124,E1123,gender,,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+124,E1123,hire_date,03.04.2018,2018-04-03,Date format,Converted to yyyy-mm-dd
+125,E1124,city,Дніпро,Dnipro,Standardised,Mapped via reference_tables variants
+125,E1124,department_name,H.R.,HR,Standardised,Mapped via reference_tables variants
+125,E1124,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+125,E1124,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+125,E1124,hire_date,15/01/2024,2024-01-15,Date format,Converted to yyyy-mm-dd
+125,E1124,salary,"57,000",57000,Text to number,Currency text / separators removed
+126,E1125,city,Odessa,Odesa,Standardised,Mapped via reference_tables variants
+126,E1125,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+126,E1125,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+126,E1125,hire_date,2025/04/18,2025-04-18,Date format,Converted to yyyy-mm-dd
+126,E1125,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+126,E1125,salary,"42,000",42000,Text to number,Currency text / separators removed
+127,E1126,city,kharkiv,Kharkiv,Standardised,Mapped via reference_tables variants
+127,E1126,employment_status,on leave,On leave,Standardised,Mapped via reference_tables variants
+127,E1126,hire_date,10/26/2021,2021-10-26,Date format,Converted to yyyy-mm-dd
+127,E1126,salary,"51,000",51000,Text to number,Currency text / separators removed
+128,E1127,city,Lwow,Lviv,Standardised,Mapped via reference_tables variants
+128,E1127,department_name,Operational,Operations,Standardised,Mapped via reference_tables variants
+128,E1127,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+128,E1127,gender,,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+128,E1127,hire_date,06.07.2022,2022-07-06,Date format,Converted to yyyy-mm-dd
+128,E1127,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+129,E1128,department_name,H.R.,HR,Standardised,Mapped via reference_tables variants
+129,E1128,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+129,E1128,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+129,E1128,hire_date,01/06/2022,2022-06-01,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+130,E1129,city,Віддалено,Remote,Standardised,Mapped via reference_tables variants
+130,E1129,department_name,Підтримка,Customer Support,Standardised,Mapped via reference_tables variants
+130,E1129,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+130,E1129,gender,Ч,Male,Standardised,Mapped via reference_tables; blank = Not specified
+130,E1129,hire_date,02.09.2016,2016-09-02,Date format,Converted to yyyy-mm-dd
+130,E1129,salary,UAH 69000,69000,Text to number,Currency text / separators removed
+131,E1130,department_name,Information Technology,IT,Standardised,Mapped via reference_tables variants
+131,E1130,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+131,E1130,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+131,E1130,hire_date,2020/02/26,2020-02-26,Date format,Converted to yyyy-mm-dd
+131,E1130,salary,UAH 102000,102000,Text to number,Currency text / separators removed
+132,E1131,city,DNIPRO,Dnipro,Standardised,Mapped via reference_tables variants
+132,E1131,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+132,E1131,gender,female,Female,Standardised,Mapped via reference_tables; blank = Not specified
+132,E1131,hire_date,14.09.2025,2025-09-14,Date format,Converted to yyyy-mm-dd
+133,E1132,city,dnipro,Dnipro,Standardised,Mapped via reference_tables variants
+133,E1132,department_id,(blank),D02,Filled / corrected,Blank id filled from department_name
+133,E1132,department_name,Маркетинг,Marketing,Standardised,Mapped via reference_tables variants
+133,E1132,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+133,E1132,hire_date,13.09.2018,2018-09-13,Date format,Converted to yyyy-mm-dd
+134,E1133,city,Одеса,Odesa,Standardised,Mapped via reference_tables variants
+134,E1133,department_name,Sale,Sales,Standardised,Mapped via reference_tables variants
+134,E1133,hire_date,07/09/2020,2020-09-07,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+135,E1134,city,Kharkov,Kharkiv,Standardised,Mapped via reference_tables variants
+135,E1134,department_name,it,IT,Standardised,Mapped via reference_tables variants
+135,E1134,hire_date,2022/12/27,2022-12-27,Date format,Converted to yyyy-mm-dd
+135,E1134,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+135,E1134,salary,"52,000",52000,Text to number,Currency text / separators removed
+136,E1135,city,Lwow,Lviv,Standardised,Mapped via reference_tables variants
+136,E1135,department_name,Human Resources,HR,Standardised,Mapped via reference_tables variants
+136,E1135,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+136,E1135,gender,Ж,Female,Standardised,Mapped via reference_tables; blank = Not specified
+136,E1135,hire_date,01/01/2024,2024-01-01,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+137,E1136,city,ODESA,Odesa,Standardised,Mapped via reference_tables variants
+137,E1136,department_name,Marketng,Marketing,Standardised,Mapped via reference_tables variants
+137,E1136,employment_status,inactive,Terminated,Standardised,Mapped via reference_tables variants
+137,E1136,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+137,E1136,hire_date,08/28/2022,2022-08-28,Date format,Converted to yyyy-mm-dd
+137,E1136,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+138,E1137,city,Київ,Kyiv,Standardised,Mapped via reference_tables variants
+138,E1137,department_name,Ops,Operations,Standardised,Mapped via reference_tables variants
+138,E1137,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+138,E1137,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+139,E1138,city,Online,Remote,Standardised,Mapped via reference_tables variants
+139,E1138,department_name,Legl,Legal,Standardised,Mapped via reference_tables variants
+139,E1138,hire_date,20.08.2023,2023-08-20,Date format,Converted to yyyy-mm-dd
+139,E1138,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+139,E1138,salary,UAH 46000,46000,Text to number,Currency text / separators removed
+140,E1139,city,Dnepr,Dnipro,Standardised,Mapped via reference_tables variants
+140,E1139,department_name,Маркетинг,Marketing,Standardised,Mapped via reference_tables variants
+140,E1139,employment_status,terminated,Terminated,Standardised,Mapped via reference_tables variants
+140,E1139,gender,Woman,Female,Standardised,Mapped via reference_tables; blank = Not specified
+140,E1139,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+141,E1140,city,Одеса,Odesa,Standardised,Mapped via reference_tables variants
+141,E1140,department_name,Tech,IT,Standardised,Mapped via reference_tables variants
+141,E1140,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+141,E1140,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+141,E1140,hire_date,01/31/2024,2024-01-31,Date format,Converted to yyyy-mm-dd
+142,E1141,city,Львів,Lviv,Standardised,Mapped via reference_tables variants
+142,E1141,department_name,Юридичний,Legal,Standardised,Mapped via reference_tables variants
+142,E1141,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+142,E1141,gender,Man,Male,Standardised,Mapped via reference_tables; blank = Not specified
+142,E1141,hire_date,2019/11/29,2019-11-29,Date format,Converted to yyyy-mm-dd
+142,E1141,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+142,E1141,salary,-42414,(blank),Cleared,"Invalid salary (zero/negative) set to empty, not guessed"
+143,E1142,city,Дніпро,Dnipro,Standardised,Mapped via reference_tables variants
+143,E1142,department_name,Marketng,Marketing,Standardised,Mapped via reference_tables variants
+143,E1142,employment_status,terminated,Terminated,Standardised,Mapped via reference_tables variants
+143,E1142,gender,Man,Male,Standardised,Mapped via reference_tables; blank = Not specified
+143,E1142,hire_date,05/10/2023,2023-10-05,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+143,E1142,salary,"32,000",32000,Text to number,Currency text / separators removed
+144,E1143,city,Kharkov,Kharkiv,Standardised,Mapped via reference_tables variants
+144,E1143,department_name,Marketng,Marketing,Standardised,Mapped via reference_tables variants
+144,E1143,gender,,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+144,E1143,hire_date,2023/07/06,2023-07-06,Date format,Converted to yyyy-mm-dd
+144,E1143,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+144,E1143,salary,27 000 грн,27000,Text to number,Currency text / separators removed
+145,E1144,city,kyiv,Kyiv,Standardised,Mapped via reference_tables variants
+145,E1144,department_name,SALES,Sales,Standardised,Mapped via reference_tables variants
+145,E1144,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+145,E1144,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+145,E1144,hire_date,16/11/2025,2025-11-16,Date format,Converted to yyyy-mm-dd
+145,E1144,salary,UAH 82000,82000,Text to number,Currency text / separators removed
+146,E1145,city,Віддалено,Remote,Standardised,Mapped via reference_tables variants
+146,E1145,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+146,E1145,hire_date,23.05.2025,2025-05-23,Date format,Converted to yyyy-mm-dd
+146,E1145,salary,39 000 грн,39000,Text to number,Currency text / separators removed
+147,E1146,city,Київ,Kyiv,Standardised,Mapped via reference_tables variants
+147,E1146,department_name,MKT,Marketing,Standardised,Mapped via reference_tables variants
+147,E1146,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+147,E1146,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+147,E1146,hire_date,2023/03/11,2023-03-11,Date format,Converted to yyyy-mm-dd
+147,E1146,salary,"35,000",35000,Text to number,Currency text / separators removed
+148,E1147,city,Lwow,Lviv,Standardised,Mapped via reference_tables variants
+148,E1147,department_name,client support,Customer Support,Standardised,Mapped via reference_tables variants
+148,E1147,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+148,E1147,gender,female,Female,Standardised,Mapped via reference_tables; blank = Not specified
+148,E1147,hire_date,04/05/2024,2024-05-04,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+149,E1148,city,kharkiv,Kharkiv,Standardised,Mapped via reference_tables variants
+149,E1148,department_name,Маркетинг,Marketing,Standardised,Mapped via reference_tables variants
+149,E1148,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+149,E1148,hire_date,30.06.2026,2026-06-30,Date format,Converted to yyyy-mm-dd
+149,E1148,salary,48 000 грн,48000,Text to number,Currency text / separators removed
+150,E1149,city,odesa,Odesa,Standardised,Mapped via reference_tables variants
+150,E1149,department_name,FIN,Finance,Standardised,Mapped via reference_tables variants
+150,E1149,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+150,E1149,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+151,E1150,city,Віддалено,Remote,Standardised,Mapped via reference_tables variants
+151,E1150,department_name,H.R.,HR,Standardised,Mapped via reference_tables variants
+151,E1150,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+151,E1150,gender,female,Female,Standardised,Mapped via reference_tables; blank = Not specified
+151,E1150,hire_date,2024/05/20,2024-05-20,Date format,Converted to yyyy-mm-dd
+151,E1150,salary,UAH 46000,46000,Text to number,Currency text / separators removed
+152,E1151,department_name,Legl,Legal,Standardised,Mapped via reference_tables variants
+152,E1151,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+152,E1151,hire_date,not a date,(blank),Cleared,Invalid date set to empty
+152,E1151,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+153,E1152,department_name,legal,Legal,Standardised,Mapped via reference_tables variants
+153,E1152,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+153,E1152,gender,Ч,Male,Standardised,Mapped via reference_tables; blank = Not specified
+153,E1152,hire_date,2017/01/07,2017-01-07,Date format,Converted to yyyy-mm-dd
+154,E1153,city,Kharkov,Kharkiv,Standardised,Mapped via reference_tables variants
+154,E1153,department_name,Маркетинг,Marketing,Standardised,Mapped via reference_tables variants
+154,E1153,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+154,E1153,gender,Woman,Female,Standardised,Mapped via reference_tables; blank = Not specified
+155,E1154,city,Віддалено,Remote,Standardised,Mapped via reference_tables variants
+155,E1154,department_name,Sale,Sales,Standardised,Mapped via reference_tables variants
+155,E1154,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+155,E1154,gender,Woman,Female,Standardised,Mapped via reference_tables; blank = Not specified
+155,E1154,hire_date,07.01.2018,2018-01-07,Date format,Converted to yyyy-mm-dd
+155,E1154,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+156,E1155,city,DNIPRO,Dnipro,Standardised,Mapped via reference_tables variants
+156,E1155,department_name,Law,Legal,Standardised,Mapped via reference_tables variants
+156,E1155,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+156,E1155,gender,M,Male,Standardised,Mapped via reference_tables; blank = Not specified
+156,E1155,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+156,E1155,salary,38 000 грн,38000,Text to number,Currency text / separators removed
+157,E1156,city,Kiev,Kyiv,Standardised,Mapped via reference_tables variants
+157,E1156,department_name,it,IT,Standardised,Mapped via reference_tables variants
+157,E1156,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+157,E1156,gender,Ч,Male,Standardised,Mapped via reference_tables; blank = Not specified
+157,E1156,hire_date,29.07.2018,2018-07-29,Date format,Converted to yyyy-mm-dd
+158,(blank),city,Online,Remote,Standardised,Mapped via reference_tables variants
+158,(blank),employee_id,(blank),(blank),"Flagged, value kept",ID missing - suggested ID E1157 (sequence)
+158,(blank),gender,Ч,Male,Standardised,Mapped via reference_tables; blank = Not specified
+158,(blank),salary,77 000 грн,77000,Text to number,Currency text / separators removed
+159,E1158,city,DNIPRO,Dnipro,Standardised,Mapped via reference_tables variants
+159,E1158,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+159,E1158,gender,Woman,Female,Standardised,Mapped via reference_tables; blank = Not specified
+159,E1158,hire_date,30.03.2019,2019-03-30,Date format,Converted to yyyy-mm-dd
+159,E1158,salary,70 000 грн,70000,Text to number,Currency text / separators removed
+160,E1159,city,Одеса,Odesa,Standardised,Mapped via reference_tables variants
+160,E1159,department_name,Information Technology,IT,Standardised,Mapped via reference_tables variants
+160,E1159,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+160,E1159,gender,Woman,Female,Standardised,Mapped via reference_tables; blank = Not specified
+160,E1159,hire_date,20.08.2022,2022-08-20,Date format,Converted to yyyy-mm-dd
+160,E1159,salary,"81,000",81000,Text to number,Currency text / separators removed
+161,E1160,city,remote,Remote,Standardised,Mapped via reference_tables variants
+161,E1160,department_id,D03,D05,Filled / corrected,ID/name conflict resolved by job_title
+161,E1160,department_name,Tech,IT,Corrected,ID/name conflict resolved by job_title
+161,E1160,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+161,E1160,gender,Man,Male,Standardised,Mapped via reference_tables; blank = Not specified
+161,E1160,hire_date,07/12/2018,2018-12-07,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+161,E1160,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+161,E1160,salary,UAH 44000,44000,Text to number,Currency text / separators removed
+162,E1161,department_name,Legl,Legal,Standardised,Mapped via reference_tables variants
+162,E1161,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+162,E1161,gender,Unknown,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+162,E1161,hire_date,19/11/2016,2016-11-19,Date format,Converted to yyyy-mm-dd
+162,E1161,salary,35 000 грн,35000,Text to number,Currency text / separators removed
+163,E1162,city,Одеса,Odesa,Standardised,Mapped via reference_tables variants
+163,E1162,department_name,Support,Customer Support,Standardised,Mapped via reference_tables variants
+163,E1162,employment_status,terminated,Terminated,Standardised,Mapped via reference_tables variants
+163,E1162,gender,M,Male,Standardised,Mapped via reference_tables; blank = Not specified
+163,E1162,hire_date,2022/08/03,2022-08-03,Date format,Converted to yyyy-mm-dd
+163,E1162,salary,30 000 грн,30000,Text to number,Currency text / separators removed
+164,E1163,city,kyiv,Kyiv,Standardised,Mapped via reference_tables variants
+164,E1163,department_name,CS,Customer Support,Standardised,Mapped via reference_tables variants
+164,E1163,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+164,E1163,gender,Ж,Female,Standardised,Mapped via reference_tables; blank = Not specified
+164,E1163,hire_date,22.11.2023,2023-11-22,Date format,Converted to yyyy-mm-dd
+164,E1163,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+164,E1163,salary,42 000 грн,42000,Text to number,Currency text / separators removed
+165,E1164,city,dnipro,Dnipro,Standardised,Mapped via reference_tables variants
+165,E1164,department_name,Human Resources,HR,Standardised,Mapped via reference_tables variants
+165,E1164,employment_status,terminated,Terminated,Standardised,Mapped via reference_tables variants
+165,E1164,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+166,E1165,city,Kharkov,Kharkiv,Standardised,Mapped via reference_tables variants
+166,E1165,department_name,People,HR,Standardised,Mapped via reference_tables variants
+166,E1165,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+166,E1165,gender,F,Female,Standardised,Mapped via reference_tables; blank = Not specified
+166,E1165,hire_date,09/06/2020,2020-06-09,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+166,E1165,performance_score,6,6,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+167,E1166,city,dnipro,Dnipro,Standardised,Mapped via reference_tables variants
+167,E1166,department_name,Finanse,Finance,Standardised,Mapped via reference_tables variants
+167,E1166,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+167,E1166,gender,,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+167,E1166,hire_date,02/07/2021,2021-07-02,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+167,E1166,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+168,E1167,city,lviv,Lviv,Standardised,Mapped via reference_tables variants
+168,E1167,department_name,Marketng,Marketing,Standardised,Mapped via reference_tables variants
+168,E1167,gender,,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+168,E1167,hire_date,27/01/2016,2016-01-27,Date format,Converted to yyyy-mm-dd
+169,E1168,city,KHARKIV,Kharkiv,Standardised,Mapped via reference_tables variants
+169,E1168,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+169,E1168,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+169,E1168,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+169,E1168,salary,UAH 37000,37000,Text to number,Currency text / separators removed
+170,E1169,city,Kharkov,Kharkiv,Standardised,Mapped via reference_tables variants
+170,E1169,department_name,Sales Dept,Sales,Standardised,Mapped via reference_tables variants
+170,E1169,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+170,E1169,gender,M,Male,Standardised,Mapped via reference_tables; blank = Not specified
+170,E1169,hire_date,2017/01/29,2017-01-29,Date format,Converted to yyyy-mm-dd
+170,E1169,salary,43 000 грн,43000,Text to number,Currency text / separators removed
+171,E1170,department_name,Ops,Operations,Standardised,Mapped via reference_tables variants
+171,E1170,gender,male,Male,Standardised,Mapped via reference_tables; blank = Not specified
+171,E1170,hire_date,26.10.2023,2023-10-26,Date format,Converted to yyyy-mm-dd
+171,E1170,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+172,E1171,department_name,Sale,Sales,Standardised,Mapped via reference_tables variants
+172,E1171,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+172,E1171,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+172,E1171,hire_date,11/12/2020,2020-12-11,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+173,E1172,department_name,legal,Legal,Standardised,Mapped via reference_tables variants
+173,E1172,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+173,E1172,gender,Unknown,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+173,E1172,hire_date,14.05.2016,2016-05-14,Date format,Converted to yyyy-mm-dd
+174,E1173,department_name,Tech,IT,Standardised,Mapped via reference_tables variants
+174,E1173,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+174,E1173,gender,Woman,Female,Standardised,Mapped via reference_tables; blank = Not specified
+174,E1173,hire_date,17.04.2024,2024-04-17,Date format,Converted to yyyy-mm-dd
+174,E1173,salary,300 000 грн,300000,Text to number,Currency text / separators removed
+175,E1174,city,Kiev,Kyiv,Standardised,Mapped via reference_tables variants
+175,E1174,department_name,CS,Customer Support,Standardised,Mapped via reference_tables variants
+175,E1174,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+175,E1174,hire_date,09/03/2024,2024-03-09,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+175,E1174,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+176,E1175,city,dnipro,Dnipro,Standardised,Mapped via reference_tables variants
+176,E1175,department_name,Information Technology,IT,Standardised,Mapped via reference_tables variants
+176,E1175,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+177,E1176,department_name,hr,HR,Standardised,Mapped via reference_tables variants
+177,E1176,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+177,E1176,gender,M,Male,Standardised,Mapped via reference_tables; blank = Not specified
+177,E1176,salary,UAH 28000,28000,Text to number,Currency text / separators removed
+178,E1177,city,Kiev,Kyiv,Standardised,Mapped via reference_tables variants
+178,E1177,department_name,I.T.,IT,Standardised,Mapped via reference_tables variants
+178,E1177,employment_status,inactive,Terminated,Standardised,Mapped via reference_tables variants
+178,E1177,hire_date,07/09/2025,2025-09-07,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+178,E1177,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+179,E1178,city,Kharkov,Kharkiv,Standardised,Mapped via reference_tables variants
+179,E1178,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+179,E1178,hire_date,12.07.2021,2021-07-12,Date format,Converted to yyyy-mm-dd
+179,E1178,salary,"38,000",38000,Text to number,Currency text / separators removed
+180,E1179,city,Kiev,Kyiv,Standardised,Mapped via reference_tables variants
+180,E1179,department_name,FIN,Finance,Standardised,Mapped via reference_tables variants
+180,E1179,gender,M,Male,Standardised,Mapped via reference_tables; blank = Not specified
+180,E1179,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+181,E1180,city,odesa,Odesa,Standardised,Mapped via reference_tables variants
+181,E1180,department_name,Юридичний,Legal,Standardised,Mapped via reference_tables variants
+181,E1180,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+181,E1180,gender,Ч,Male,Standardised,Mapped via reference_tables; blank = Not specified
+181,E1180,hire_date,06.10.2022,2022-10-06,Date format,Converted to yyyy-mm-dd
+181,E1180,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+181,E1180,salary,36 000 грн,36000,Text to number,Currency text / separators removed
+182,E1181,department_name,Юридичний,Legal,Standardised,Mapped via reference_tables variants
+182,E1181,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+182,E1181,gender,Unknown,Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+182,E1181,hire_date,23/10/2024,2024-10-23,Date format,Converted to yyyy-mm-dd
+182,E1181,salary,UAH 71000,71000,Text to number,Currency text / separators removed
+183,E1182,city,remote,Remote,Standardised,Mapped via reference_tables variants
+183,E1182,department_name,Marketng,Marketing,Standardised,Mapped via reference_tables variants
+183,E1182,employment_status,Звільнений,Terminated,Standardised,Mapped via reference_tables variants
+183,E1182,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+183,E1182,hire_date,10/10/2016,2016-10-10,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+183,E1182,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+183,E1182,salary,"46,000",46000,Text to number,Currency text / separators removed
+184,E1183,department_name,finance,Finance,Standardised,Mapped via reference_tables variants
+184,E1183,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+184,E1183,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+184,E1183,hire_date,27/04/2026,2026-04-27,Date format,Converted to yyyy-mm-dd
+185,E1184,city,Київ,Kyiv,Standardised,Mapped via reference_tables variants
+185,E1184,department_name,Operational,Operations,Standardised,Mapped via reference_tables variants
+185,E1184,gender,female,Female,Standardised,Mapped via reference_tables; blank = Not specified
+185,E1184,hire_date,27/03/2023,2023-03-27,Date format,Converted to yyyy-mm-dd
+185,E1184,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+186,E1185,city,KHARKIV,Kharkiv,Standardised,Mapped via reference_tables variants
+186,E1185,department_name,SALES,Sales,Standardised,Mapped via reference_tables variants
+186,E1185,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+186,E1185,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+186,E1185,hire_date,21/05/2020,2020-05-21,Date format,Converted to yyyy-mm-dd
+186,E1185,performance_score,0,0,"Flagged, value kept","Outside assumed 1-5 scale; value kept, flagged for review"
+186,E1185,salary,48 000 грн,48000,Text to number,Currency text / separators removed
+187,E1186,city,Київ,Kyiv,Standardised,Mapped via reference_tables variants
+187,E1186,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+187,E1186,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+187,E1186,hire_date,08.02.2021,2021-02-08,Date format,Converted to yyyy-mm-dd
+187,E1186,salary,"30,000",30000,Text to number,Currency text / separators removed
+188,E1187,city,Odessa,Odesa,Standardised,Mapped via reference_tables variants
+188,E1187,department_name,Tech,IT,Standardised,Mapped via reference_tables variants
+188,E1187,employment_status,terminated,Terminated,Standardised,Mapped via reference_tables variants
+188,E1187,gender,Woman,Female,Standardised,Mapped via reference_tables; blank = Not specified
+189, ,department_name,I.T.,IT,Standardised,Mapped via reference_tables variants
+189, ,employee_id, ,(blank),"Flagged, value kept",ID missing - suggested ID E1188 (sequence)
+189, ,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+189, ,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+189, ,hire_date,08/03/2023,2023-03-08,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+190,E1189,city,dnipro,Dnipro,Standardised,Mapped via reference_tables variants
+190,E1189,department_name,client support,Customer Support,Standardised,Mapped via reference_tables variants
+190,E1189,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+190,E1189,gender,F,Female,Standardised,Mapped via reference_tables; blank = Not specified
+190,E1189,hire_date,2025/10/11,2025-10-11,Date format,Converted to yyyy-mm-dd
+191,E1190,city,remote,Remote,Standardised,Mapped via reference_tables variants
+191,E1190,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+191,E1190,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+191,E1190,hire_date,12/12/2019,2019-12-12,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+192,E1191,city,remote,Remote,Standardised,Mapped via reference_tables variants
+192,E1191,department_name,Legl,Legal,Standardised,Mapped via reference_tables variants
+192,E1191,employment_status,working,Active,Standardised,Mapped via reference_tables variants
+192,E1191,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+192,E1191,hire_date,10/05/2020,2020-05-10,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+193,E1192,city,Online,Remote,Standardised,Mapped via reference_tables variants
+193,E1192,department_name,hr,HR,Standardised,Mapped via reference_tables variants
+193,E1192,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+193,E1192,hire_date,02/05/2018,2018-05-02,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+193,E1192,salary,UAH 38000,38000,Text to number,Currency text / separators removed
+194,E1193,city,lviv,Lviv,Standardised,Mapped via reference_tables variants
+194,E1193,gender,Ж,Female,Standardised,Mapped via reference_tables; blank = Not specified
+194,E1193,hire_date,29/08/2020,2020-08-29,Date format,Converted to yyyy-mm-dd
+194,E1193,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+194,E1193,salary,UAH 37000,37000,Text to number,Currency text / separators removed
+195,E1194,city,KYIV,Kyiv,Standardised,Mapped via reference_tables variants
+195,E1194,department_name,it,IT,Standardised,Mapped via reference_tables variants
+195,E1194,gender,чоловік,Male,Standardised,Mapped via reference_tables; blank = Not specified
+195,E1194,hire_date,03/08/2024,2024-08-03,Date format,"Converted to yyyy-mm-dd; ambiguous dd/mm vs mm/dd, assumed dd/mm"
+195,E1194,performance_score,(blank),(blank),"Flagged, value kept",Missing score
+196,E1195,department_name,Information Technology,IT,Standardised,Mapped via reference_tables variants
+196,E1195,employment_status,Активний,Active,Standardised,Mapped via reference_tables variants
+196,E1195,gender,female,Female,Standardised,Mapped via reference_tables; blank = Not specified
+196,E1195,hire_date,01.05.2023,2023-05-01,Date format,Converted to yyyy-mm-dd
+197,E1196,city,kyiv,Kyiv,Standardised,Mapped via reference_tables variants
+197,E1196,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+197,E1196,gender,жінка,Female,Standardised,Mapped via reference_tables; blank = Not specified
+197,E1196,hire_date,19.10.2020,2020-10-19,Date format,Converted to yyyy-mm-dd
+198,E1197,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+198,E1197,gender,Man,Male,Standardised,Mapped via reference_tables; blank = Not specified
+198,E1197,hire_date,2025/08/15,2025-08-15,Date format,Converted to yyyy-mm-dd
+198,E1197,salary,"47,000",47000,Text to number,Currency text / separators removed
+199,E1198,city,Одеса,Odesa,Standardised,Mapped via reference_tables variants
+199,E1198,department_name,Law,Legal,Standardised,Mapped via reference_tables variants
+199,E1198,employment_status,active,Active,Standardised,Mapped via reference_tables variants
+199,E1198,gender,(blank),Not specified,Standardised,Mapped via reference_tables; blank = Not specified
+199,E1198,hire_date,16.04.2025,2025-04-16,Date format,Converted to yyyy-mm-dd
+199,E1198,salary,90 000 грн,90000,Text to number,Currency text / separators removed
+200,E1199,city,Дніпро,Dnipro,Standardised,Mapped via reference_tables variants
+200,E1199,department_name,Information Technology,IT,Standardised,Mapped via reference_tables variants
+200,E1199,employment_status,ACTIVE,Active,Standardised,Mapped via reference_tables variants
+200,E1199,gender,Ч,Male,Standardised,Mapped via reference_tables; blank = Not specified
+200,E1199,hire_date,02/13/2019,2019-02-13,Date format,Converted to yyyy-mm-dd
+200,E1199,salary,UAH 54000,54000,Text to number,Currency text / separators removed
+201,E1020,(whole row),exact duplicate of row 20,removed,Row removed,Exact duplicate (all 11 fields identical to E1020 in row 20)

@@ -1,0 +1,64 @@
+-- HR_Dashboard.pbix: DAX measures and calculated columns (table: employees)
+-- Reference date for tenure: 30 Oct 2026. Outlier threshold 87,000 = Q3 + 1.5 * IQR.
+
+------------------------------------------------------------ Calculated columns
+Tenure (yrs) =
+IF(ISBLANK(employees[hire_date]), BLANK(),
+   DATEDIFF(employees[hire_date], DATE(2026, 10, 30), DAY) / 365.25)
+
+Salary group =
+IF(ISBLANK(employees[salary]), "No valid salary",
+   IF(employees[salary] > 87000, "Outlier (> 87,000)", "Within IQR range"))
+
+------------------------------------------------------------ KPI measures (active employees only)
+Active Employees = CALCULATE(COUNTROWS(employees), employees[employment_status] = "Active")
+
+Avg Salary    = CALCULATE(AVERAGE(employees[salary]), employees[employment_status] = "Active")
+Median Salary = CALCULATE(MEDIAN(employees[salary]),  employees[employment_status] = "Active")
+
+-- FOP = payroll fund
+FOP = CALCULATE(SUM(employees[salary]), employees[employment_status] = "Active")
+
+Avg Tenure (yrs) =
+CALCULATE(
+    AVERAGEX(
+        FILTER(employees, NOT ISBLANK(employees[hire_date])),
+        DATEDIFF(employees[hire_date], DATE(2026, 10, 30), DAY) / 365.25
+    ),
+    employees[employment_status] = "Active"
+)
+
+------------------------------------------------------------ Share and comparison measures
+FOP % of Total = DIVIDE([FOP], CALCULATE([FOP], ALLSELECTED(employees)))
+
+Company Avg Salary = CALCULATE([Avg Salary], ALLSELECTED(employees))
+
+-- Conditional colour for the "average salary by department" bars
+Bar Color = IF([Avg Salary] >= [Company Avg Salary], "#2F5FB3", "#A8C0E8")
+
+------------------------------------------------------------ Gender pay gap (median-based)
+Median Salary Male =
+CALCULATE(MEDIAN(employees[salary]), employees[employment_status] = "Active", employees[gender] = "Male")
+
+Median Salary Female =
+CALCULATE(MEDIAN(employees[salary]), employees[employment_status] = "Active", employees[gender] = "Female")
+
+Gender Pay Gap (median) =
+DIVIDE([Median Salary Male] - [Median Salary Female], [Median Salary Male])
+
+------------------------------------------------------------ Trend line of salary vs tenure
+-- Least-squares slope: UAH per year of tenure
+Trend Slope (UAH per year) =
+VAR T =
+    FILTER(
+        employees,
+        employees[employment_status] = "Active"
+            && NOT ISBLANK(employees[salary])
+            && NOT ISBLANK(employees[Tenure (yrs)])
+    )
+VAR n   = COUNTROWS(T)
+VAR sx  = SUMX(T, employees[Tenure (yrs)])
+VAR sy  = SUMX(T, employees[salary])
+VAR sxy = SUMX(T, employees[Tenure (yrs)] * employees[salary])
+VAR sxx = SUMX(T, employees[Tenure (yrs)] ^ 2)
+RETURN DIVIDE(n * sxy - sx * sy, n * sxx - sx ^ 2)

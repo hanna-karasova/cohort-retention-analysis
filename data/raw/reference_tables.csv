@@ -1,0 +1,9 @@
+department_id,canonical_department,accepted_variants,Unnamed: 3,canonical_city,accepted_variants.1,Unnamed: 6,canonical_gender,accepted_variants.2,Unnamed: 9,canonical_status,accepted_variants.3
+D01,Sales,"Sales, sales, SALES, Sale, Sales Dept, Відділ продажів",,Kyiv,"Kyiv, kyiv, Kiev, Київ, KYIV",,Female,"Female, F, female, Ж, жінка, Woman",,Active,"Active, active, ACTIVE, Активний, working"
+D02,Marketing,"Marketing, marketing, MKT, Маркетинг, Marketng",,Lviv,"Lviv, lviv, Львів, LVIV, Lwow",,Male,"Male, M, male, Ч, чоловік, Man",,Terminated,"Terminated, terminated, Звільнений, inactive"
+D03,Finance,"Finance, finance, FIN, Фінанси, Finanse",,Odesa,"Odesa, Odessa, odesa, Одеса, ODESA",,Not specified,"Not specified, N/A, Unknown",,On leave,"On leave, on leave, Відпустка, maternity leave, sick leave"
+D04,HR,"HR, hr, Human Resources, People, H.R.",,Dnipro,"Dnipro, Dnepr, dnipro, Дніпро, DNIPRO",,,,,,
+D05,IT,"IT, it, Information Technology, Tech, I.T.",,Kharkiv,"Kharkiv, Kharkov, kharkiv, Харків, KHARKIV",,,,,,
+D06,Operations,"Operations, ops, Ops, Операції, Operational",,Remote,"Remote, remote, REM, Віддалено, Online",,,,,,
+D07,Customer Support,"Customer Support, Support, CS, client support, Підтримка",,,,,,,,,
+D08,Legal,"Legal, legal, Юридичний, Law, Legl",,,,,,,,,

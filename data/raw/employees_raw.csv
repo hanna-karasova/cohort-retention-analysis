@@ -1,0 +1,201 @@
+employee_id,full_name,department_id,department_name,job_title,salary,hire_date,gender,city,employment_status,performance_score
+E1001,Iryna Lysenko,D06,Operations,Procurement Specialist,32000,2016-05-10,Female,lviv,active,6
+E1002,Yurii Rudenko,D05,IT,Software Engineer,91000,15/10/2017,Unknown,REM,active,5
+E1003,Oleksandr Kravchenko,D02,MKT,Marketing Specialist,"48,000",07/03/2024,чоловік,Kyiv,inactive,0
+E1004,Anastasiia Koval,D01,SALES,Sales Representative,"29,000",04.08.2025,Female,Харків,Відпустка,4
+E1005,Maksym Moroz,D05,Information Technology,Software Engineer,69000,27.12.2021,M,Одеса,Активний,2
+E1006,Andrii Tkachenko,D03,Finanse,Accountant,"54,000",2026/03/29,Man,REM,active,4
+E1007,Dmytro Tkachenko,D06,Операції,Office Manager,"32,000",2020/10/20,Ч,Львів,active,6
+E1008,Olena Bondarenko,D08,legal,Paralegal,41000,2020/04/12,Ж,KYIV,ACTIVE,4
+E1009,Daria Marchenko,D08,Legal,Legal Counsel,76 000 грн,02/05/2024,,remote,working,4
+E1010,Dmytro Rudenko,D08,Юридичний,Contract Manager,63000,2021-06-24,Male,Львів,ACTIVE,6
+E1011,Maksym Koval,D03,finance,Financial Analyst,67 000 грн,2021/04/30,N/A,Kiev,working,6
+E1012,Yurii Tkachenko,D07,client support,Support Team Lead,0,04/15/2023,,KHARKIV,maternity leave,4
+E1013,Nadiia Rudenko,D02,marketing,Marketing Specialist,37000,2023-01-28,F,Odesa,Active,4
+E1014,Maksym Tkachenko,D07,Customer Support,Support Team Lead,43000,18/10/2024,,Odessa,Active,0
+E1015,Roman Lysenko,D01,Sale,Sales Representative,26000,2019-10-21,M,Dnepr,active,2
+E1016,Roman Tkachenko,D05,it,System Administrator,UAH 56000,2025/08/07,Male,Lviv,Terminated,2
+E1017,Roman Tkachenko,D08,legal,Contract Manager,56 000 грн,05/18/2020,Ч,dnipro,Активний,1
+E1018,Tetiana Tkachenko,D06,Operational,Office Manager,35000,31/02/2024,Female,Lviv,working,0
+E1019,Iryna Bondarenko,D05,I.T.,Software Engineer,67000,2020-07-11,,kyiv,Terminated,2
+E1020,Viktoriia Lysenko,D06,Операції,Procurement Specialist,UAH 44000,03/28/2023,Ж,odesa,Active,5
+E1021,Yuliia Rudenko,D01,Sales Dept,Sales Manager,54000,02/22/2020,N/A,Київ,Звільнений,3
+E1022,Nadiia Moroz,D06,Operational,Operations Manager,59000,2024/04/28,N/A,REM,Звільнений,5
+E1023,Daria Rudenko,D06,Ops,Logistics Coordinator,36000,04/20/2025,Not specified,Remote,ACTIVE,1
+E1024,Mykhailo Lysenko,D07,CS,Support Team Lead,37000,2022-02-12,male,Online,terminated,2
+E1025,Maria Tkachenko,D05,IT,QA Engineer,"56,000",30/11/2025,жінка,Odessa,terminated,2
+E1026,Anastasiia Kravchenko,D07,Support,Technical Support Specialist,53000,02.02.2025,female,kyiv,Terminated,4
+E1027,Sofia Kravchenko,D04,HR,Onboarding Specialist,32 000 грн,02/03/2018,female,Львів,Active,4
+E1028,Andrii Moroz,D08,Юридичний,Compliance Specialist,59000,05.12.2018,,REM,Terminated,1
+E1029,Vladyslav Kozak,D01,Sale,Sales Representative,,30/06/2016,Male,Online,working,0
+E1030,Viktoriia Kravchenko,D06,ops,Procurement Specialist,43000,09/08/2021,Woman,Дніпро,Звільнений,2
+E1031,Yurii Polishchuk,D04,Human Resources,Recruiter,44000,2020/07/21,Male,Львів,ACTIVE,3
+E1032,Roman Moroz,D02,Marketng,Content Manager,28000,12/13/2016,чоловік,DNIPRO,ACTIVE,
+E1033,Iryna Shevchenko,D08,sales,Sales Representative,26000,25/10/2016,Ж,Lwow,terminated,
+E1034,Iryna Moroz,D06,Операції,Office Manager,UAH 31000,2025/01/06,Ж,Dnipro,working,2
+E1035,Yurii Rudenko,D03,Finance,Finance Manager,"83,000",30/12/2025,чоловік,Lwow,maternity leave,0
+E1036,Maksym Savchenko,D07,Підтримка,Technical Support Specialist,37000,2024/09/20,,lviv,ACTIVE,4
+E1037,Bohdan Rudenko,D05,Information Technology,Software Engineer,66 000 грн,17.09.2017,Male,Одеса,Активний,3
+E1038,Yuliia Polishchuk,D04,People,Onboarding Specialist,41000,2025/11/16,Ж,Київ,Active,0
+E1039,Ivan Lysenko,D08,Юридичний,Paralegal,32 000 грн,22/01/2019,,Dnipro,Активний,0
+E1040,Nadiia Rudenko,D04,People,Recruiter,33000,2016-04-21,Woman,Дніпро,active,4
+E1041,Bohdan Tkachenko,D07,Support,Customer Support Specialist,UAH 30000,30/04/2025,male,Odesa,Активний,3
+E1042,Viktoriia Koval,D01,Sales Dept,Sales Manager,54000,2018-03-27,жінка,Odessa,on leave,1
+E1043,Daria Marchenko,D02,Marketing,PPC Specialist,-40506,2024-05-21,N/A,dnipro,Active,0
+E1044,Yuliia Koval,D05,Information Technology,System Administrator,56000,2019/05/20,Not specified,DNIPRO,Active,4
+E1010,Mykhailo Kravchenko,D04,People,People Partner,UAH 46000,23/01/2020,N/A,Київ,active,4
+E1010,Ivan Kozak,D07,CS,Technical Support Specialist,38000,20.01.2021,Ч,DNIPRO,working,4
+E1047,Dmytro Savchenko,D06,Ops,Operations Manager,"56,000",09/07/2022,чоловік,Dnipro,working,5
+E1048,Roman Rudenko,D08,Legal,Contract Manager,UAH 62000,01/16/2017,M,Віддалено,terminated,
+E1049,Serhii Kravchenko,D03,Finanse,Payroll Specialist,"34,000",02/01/2021,Unknown,dnipro,active,6
+E1050,Bohdan Marchenko,D02,marketing,Content Manager,45 000 грн,2019/02/06,,KYIV,ACTIVE,4
+E1051,Dmytro Melnyk,D08,legal,Compliance Specialist,38 000 грн,2016/08/11,male,lviv,Активний,6
+E1052,Roman Kravchenko,D01,Sales,Sales Representative,"26,000",2021-05-10,Male,Дніпро,maternity leave,1
+E1053,Nadiia Melnyk,D01,Відділ продажів,Sales Manager,47000,2020/08/31,жінка,Lwow,active,4
+E1054,Taras Polishchuk,D07,client support,Technical Support Specialist,34000,2024-04-19,M,Dnepr,ACTIVE,0
+E1055,Iryna Shevchenko,,ops,Logistics Coordinator,UAH 33000,08/06/2018,Woman,kharkiv,Активний,0
+E1056,Taras Marchenko,D01,sales,Sales Representative,40 000 грн,03/09/2026,N/A,Remote,Active,6
+E1057,Sofia Lysenko,D02,MKT,Content Manager,"34,000",15/07/2021,Female,DNIPRO,Active,4
+E1058,Kateryna Moroz,D07,CS,Customer Success Manager,59000,07/29/2024,жінка,Kyiv,on leave,0
+E1059,Oleksandr Moroz,D05,Tech,QA Engineer,UAH 59000,09/27/2019,Not specified,lviv,ACTIVE,2
+E1060,Mykhailo Shevchenko,D04,People,People Partner,50000,2020/07/13,Male,Online,maternity leave,3
+E1061,Yurii Savchenko,D04,hr,People Partner,"62,000",05/27/2026,Ч,Харків,Active,4
+E1062,Tetiana Rudenko,D01,Відділ продажів,Account Executive,40000,26.04.2017,Ж,REM,working,4
+E1063,Sofia Rudenko,D06,Операції,Office Manager,27000,10.11.2025,Female,dnipro,Активний,4
+E1064,Ivan Melnyk,D04,H.R.,People Partner,62000,31/08/2017,чоловік,Київ,ACTIVE,0
+E1065,Maksym Lysenko,D04,H.R.,Onboarding Specialist,31 000 грн,2020-08-09,male,Дніпро,inactive,4
+E1066,Daria Kozak,D04,hr,Onboarding Specialist,0,2020-12-08,жінка,Київ,Terminated,2
+E1067,Serhii Kravchenko,D07,client support,Support Team Lead,56000,2019/09/07,Ч,Kiev,Активний,4
+E1068,Taras Melnyk,D07,Customer Support,Customer Support Specialist,UAH 36000,2024-07-11,,lviv,Відпустка,2
+E1069,Bohdan Kravchenko,D08,Legal,Compliance Specialist,60000,24.08.2023,M,kyiv,Active,4
+E1070,Tetiana Tkachenko,D06,Операції,Logistics Coordinator,UAH 42000,08/02/2016,Unknown,DNIPRO,active,5
+E1071,Ivan Melnyk,D01,SALES,Sales Representative,UAH 36000,2020/04/11,male,Online,ACTIVE,4
+E1072,Serhii Shevchenko,D08,Юридичний,Legal Counsel,69000,05/04/2025,M,Online,ACTIVE,1
+E1073,Taras Moroz,D02,marketing,Content Manager,"38,000",2016/05/16,Unknown,remote,Terminated,1
+E1074,Iryna Marchenko,D08,Юридичний,Paralegal,34000,21.01.2019,female,LVIV,ACTIVE,3
+E1075,Iryna Marchenko,D07,CS,Customer Support Specialist,40000,12/11/2024,Female,dnipro,working,4
+E1076,Yurii Kravchenko,D02,MKT,Content Manager,UAH 30000,2025/11/30,male,KHARKIV,active,4
+E1077,Oleksandr Bondarenko,D06,Операції,Procurement Specialist,28000,not a date,M,Віддалено,Активний,
+E1078,Ivan Bondarenko,D04,H.R.,Onboarding Specialist,UAH 37000,2019-02-19,Unknown,Kharkov,Активний,2
+E1079,Anastasiia Rudenko,D05,it,QA Engineer,72000,2018-02-16,,Kyiv,active,3
+E1080,Maksym Bondarenko,D06,Operational,Operations Manager,77000,20.03.2022,чоловік,kyiv,terminated,4
+E1081,Iryna Rudenko,D04,hr,HR Specialist,32000,15.04.2016,Female,odesa,active,3
+E1082,Iryna Lysenko,D05,IT,Software Engineer,74000,01/10/2021,жінка,ODESA,Active,2
+E1083,Serhii Melnyk,D05,it,Data Analyst,UAH 56000,2020-10-12,,Віддалено,Terminated,1
+E1084,Tetiana Kozak,D03,Legl,Contract Manager,60000,2022/09/12,female,Київ,working,6
+E1085,Bohdan Lysenko,D06,Operations,Operations Manager,UAH 72000,31/01/2021,,Remote,ACTIVE,4
+E1086,Maksym Koval,D05,Information Technology,QA Engineer,41000,05/07/2024,N/A,Lwow,Active,2
+E1087,Yuliia Kravchenko,D05,I.T.,QA Engineer,79000,2019/03/24,female,REM,Active,4
+E1088,Maksym Koval,D05,it,Software Engineer,"74,000",19/01/2025,чоловік,Online,working,2
+E1089,Yurii Melnyk,D06,Operational,Operations Manager,50000,05/02/2026,Unknown,Kharkiv,active,5
+E1090,Anastasiia Moroz,D07,Підтримка,Technical Support Specialist,50000,20/03/2020,Ж,Kiev,active,2
+E1091,Iryna Marchenko,D04,Human Resources,HR Specialist,"40,000",02/10/2020,жінка,Київ,Активний,2
+E1092,Oleksandr Melnyk,D03,Finanse,Financial Analyst,UAH 54000,2019-06-17,M,Одеса,working,0
+E1093,Tetiana Melnyk,D01,sales,Sales Representative,UAH 28000,20.12.2017,Ж,Lwow,active,1
+E1094,Olena Polishchuk,D05,Information Technology,Data Analyst,"41,000",06/06/2022,,dnipro,Active,2
+E1095,Ivan Kravchenko,D04,Human Resources,Recruiter,250000,2020/06/28,Male,Харків,ACTIVE,2
+E1096,Daria Moroz,D07,Support,Customer Success Manager,38 000 грн,12/02/2019,Woman,lviv,terminated,6
+E1097,Tetiana Marchenko,D01,SALES,Account Executive,52 000 грн,16/01/2023,,Lwow,sick leave,2
+E1098,Dmytro Savchenko,D05,I.T.,QA Engineer,"50,000",2019/12/12,Male,REM,Активний,5
+E1099,Viktoriia Koval,D05,IT,QA Engineer,UAH 54000,2022-03-20,Ж,ODESA,active,6
+E1100,Oleksandr Marchenko,D04,People,Recruiter,54000,31.03.2023,Male,kyiv,Активний,3
+E1101,Serhii Polishchuk,D08,Legl,Contract Manager,53000,11/06/2024,Male,odesa,Active,3
+E10A2,Taras Kozak,D05,Tech,QA Engineer,65000,08/02/2017,Unknown,Одеса,active,3
+E1103,Yurii Marchenko,D06,Operations,Procurement Specialist,39000,2024/04/14,Male,Харків,working,3
+E1104,Maria Marchenko,D04,Human Resources,People Partner,55 000 грн,2019-04-26,жінка,Lwow,working,4
+E1105,Dmytro Bondarenko,D01,SALES,Account Executive,39 000 грн,27/06/2016,male,Kharkov,Активний,0
+E1106,Tetiana Marchenko,D06,Операції,Logistics Coordinator,"45,000",25/05/2022,Ж,kharkiv,Активний,4
+E1107,Tetiana Melnyk,D05,Tech,Software Engineer,"60,000",2017/02/24,Not specified,Львів,Active,
+E1108,Yuliia Koval,D07,CS,Technical Support Specialist,UAH 51000,2026-06-08,Ж,Kharkiv,inactive,4
+E1109,Maksym Shevchenko,D05,it,System Administrator,48000,15.11.2024,M,Kyiv,ACTIVE,2
+E1110,Roman Kozak,D08,Law,Contract Manager,44 000 грн,2022/02/25,чоловік,Віддалено,Terminated,5
+E1111,Kateryna Polishchuk,D07,Support,Customer Success Manager,UAH 54000,20/05/2025,жінка,KYIV,Active,0
+E1112,Tetiana Polishchuk,D06,Operational,Logistics Coordinator,UAH 26000,2023-06-30,жінка,REM,Active,0
+E1113,Andrii Moroz,D08,Legl,Legal Counsel,"68,000",2020-01-02,male,Dnepr,Active,3
+E1114,Mykhailo Kravchenko,D07,CS,Support Team Lead,57000,19/10/2023,Man,kyiv,active,3
+E1115,Anna Marchenko,D01,Sale,Sales Manager,"41,000",12/10/2021,жінка,Одеса,Відпустка,1
+E1116,Andrii Moroz,D01,Відділ продажів,Account Executive,"43,000",26/06/2020,Ч,odesa,active,2
+E1117,Oleksandr Lysenko,D05,Tech,QA Engineer,57000,2018/01/09,male,kharkiv,On leave,4
+E1118,Taras Lysenko,D01,Відділ продажів,Sales Representative,,06/22/2016,чоловік,Одеса,ACTIVE,
+E1119,Andrii Kravchenko,D06,Operations,Operations Manager,63000,24/10/2022,Not specified,remote,Active,3
+E1120,Olena Kozak,D03,FIN,Payroll Specialist,"29,000",2024-07-22,,Dnepr,working,
+E1121,Anna Lysenko,D04,Human Resources,People Partner,UAH 41000,04/27/2017,female,LVIV,terminated,6
+E1122,Iryna Koval,D08,Юридичний,Paralegal,30000,06/25/2025,Woman,Львів,Terminated,
+E1123,Yurii Lysenko,D05,Information Technology,QA Engineer,59000,03.04.2018,N/A,LVIV,Active,3
+E1124,Tetiana Kozak,D04,H.R.,People Partner,"57,000",15/01/2024,,Дніпро,Активний,2
+E1125,Iryna Savchenko,D07,Customer Support,Support Team Lead,"42,000",2025/04/18,,Odessa,active,6
+E1126,Tetiana Bondarenko,D05,IT,Data Analyst,"51,000",10/26/2021,Female,kharkiv,on leave,4
+E1127,Nadiia Kozak,D06,Operational,Procurement Specialist,41000,06.07.2022,N/A,Lwow,working,6
+E1128,Anna Moroz,D04,H.R.,HR Specialist,51000,01/06/2022,жінка,Kyiv,Активний,5
+E1129,Roman Tkachenko,D07,Підтримка,Customer Success Manager,UAH 69000,02.09.2016,Ч,Віддалено,Активний,5
+E1130,Viktoriia Lysenko,D05,Information Technology,Software Engineer,UAH 102000,2020/02/26,,Odesa,ACTIVE,3
+E1131,Iryna Koval,D03,Finance,Payroll Specialist,31000,14.09.2025,female,DNIPRO,ACTIVE,4
+E1132,Roman Shevchenko,,Маркетинг,SEO Specialist,38000,13.09.2018,чоловік,dnipro,Active,4
+E1133,Anna Koval,D01,Sale,Business Development Manager,66000,07/09/2020,Not specified,Одеса,Active,5
+E1134,Oleksandr Polishchuk,D05,it,QA Engineer,"52,000",2022/12/27,Male,Kharkov,Terminated,6
+E1135,Nadiia Rudenko,D04,Human Resources,People Partner,43000,01/01/2024,Ж,Lwow,Активний,1
+E1136,Viktoriia Bondarenko,D02,Marketng,PPC Specialist,41000,08/28/2022,,ODESA,inactive,0
+E1137,Bohdan Moroz,D06,Ops,Office Manager,29000,2026-01-29,чоловік,Київ,ACTIVE,4
+E1138,Nadiia Savchenko,D08,Legl,Contract Manager,UAH 46000,20.08.2023,Female,Online,Active,0
+E1139,Yuliia Lysenko,D02,Маркетинг,Content Manager,28000,2025-10-15,Woman,Dnepr,terminated,6
+E1140,Sofia Rudenko,D05,Tech,System Administrator,47000,01/31/2024,жінка,Одеса,active,3
+E1141,Serhii Lysenko,D08,Юридичний,Compliance Specialist,-42414,2019/11/29,Man,Львів,ACTIVE,
+E1142,Dmytro Melnyk,D02,Marketng,SEO Specialist,"32,000",05/10/2023,Man,Дніпро,terminated,2
+E1143,Daria Bondarenko,D02,Marketng,Content Manager,27 000 грн,2023/07/06,N/A,Kharkov,Active,0
+E1144,Tetiana Shevchenko,D01,SALES,Business Development Manager,UAH 82000,16/11/2025,,kyiv,ACTIVE,3
+E1145,Sofia Rudenko,D04,HR,HR Specialist,39 000 грн,23.05.2025,Not specified,Віддалено,Активний,1
+E1146,Taras Kozak,D02,MKT,Marketing Specialist,"35,000",2023/03/11,чоловік,Київ,active,3
+E1147,Maria Bondarenko,D07,client support,Customer Success Manager,62000,04/05/2024,female,Lwow,active,5
+E1148,Oleksandr Polishchuk,D02,Маркетинг,SEO Specialist,48 000 грн,30.06.2026,Male,kharkiv,Активний,3
+E1149,Ivan Kozak,D03,FIN,Payroll Specialist,29000,2023-06-28,,odesa,active,3
+E1150,Viktoriia Melnyk,D04,H.R.,People Partner,UAH 46000,2024/05/20,female,Віддалено,working,3
+E1151,Roman Marchenko,D08,Legl,Contract Manager,41000,not a date,Not specified,Lviv,working,
+E1152,Mykhailo Savchenko,D08,legal,Contract Manager,48000,2017/01/07,Ч,Lviv,Активний,4
+E1153,Daria Savchenko,D02,Маркетинг,SEO Specialist,54000,2018-11-08,Woman,Kharkov,working,5
+E1154,Daria Shevchenko,D01,Sale,Sales Representative,37000,07.01.2018,Woman,Віддалено,ACTIVE,
+E1155,Oleksandr Moroz,D08,Law,Paralegal,38 000 грн,2019-11-25,M,DNIPRO,Активний,6
+E1156,Roman Moroz,D05,it,Data Analyst,74000,29.07.2018,Ч,Kiev,active,4
+,Taras Marchenko,D03,Finance,Financial Analyst,77 000 грн,2022-08-29,Ч,Online,Active,4
+E1158,Daria Tkachenko,D03,Finance,Finance Manager,70 000 грн,30.03.2019,Woman,DNIPRO,ACTIVE,1
+E1159,Viktoriia Rudenko,D05,Information Technology,Software Engineer,"81,000",20.08.2022,Woman,Одеса,working,5
+E1160,Vladyslav Bondarenko,D03,Tech,QA Engineer,UAH 44000,07/12/2018,Man,remote,Активний,6
+E1161,Serhii Bondarenko,D08,Legl,Paralegal,35 000 грн,19/11/2016,Unknown,Dnipro,working,5
+E1162,Yurii Kozak,D07,Support,Customer Support Specialist,30 000 грн,2022/08/03,M,Одеса,terminated,2
+E1163,Kateryna Lysenko,D07,CS,Customer Success Manager,42 000 грн,22.11.2023,Ж,kyiv,working,
+E1164,Mykhailo Kravchenko,D04,Human Resources,Onboarding Specialist,30000,2021-03-23,,dnipro,terminated,3
+E1165,Anastasiia Bondarenko,D04,People,HR Specialist,26000,09/06/2020,F,Kharkov,ACTIVE,6
+E1166,Mykhailo Moroz,D03,Finanse,Accountant,34000,02/07/2021,N/A,dnipro,active,
+E1167,Mykhailo Shevchenko,D02,Marketng,SEO Specialist,42000,27/01/2016,N/A,lviv,Active,2
+E1168,Bohdan Shevchenko,D06,Operations,Logistics Coordinator,UAH 37000,2016-03-05,чоловік,KHARKIV,Активний,0
+E1169,Andrii Rudenko,D01,Sales Dept,Sales Representative,43 000 грн,2017/01/29,M,Kharkov,active,4
+E1170,Oleksandr Kravchenko,D06,Ops,Procurement Specialist,49000,26.10.2023,male,Odesa,Active,
+E1171,Andrii Moroz,D01,Sale,Business Development Manager,46000,11/12/2020,чоловік,Kharkiv,working,3
+E1172,Maksym Melnyk,D08,legal,Contract Manager,45000,14.05.2016,Unknown,Remote,active,5
+E1173,Nadiia Tkachenko,D05,Tech,Data Analyst,300 000 грн,17.04.2024,Woman,Odesa,working,4
+E1174,Maksym Koval,D07,CS,Customer Support Specialist,29000,09/03/2024,Male,Kiev,Активний,0
+E1175,Viktoriia Kozak,D05,Information Technology,System Administrator,51000,2018-10-06,Female,dnipro,active,2
+E1176,Oleksandr Koval,D04,hr,Onboarding Specialist,UAH 28000,2019-01-09,M,Odesa,active,5
+E1177,Olena Kravchenko,D05,I.T.,System Administrator,53000,07/09/2025,Female,Kiev,inactive,0
+E1178,Maria Moroz,D04,HR,Recruiter,"38,000",12.07.2021,Not specified,Kharkov,Активний,3
+E1179,Serhii Tkachenko,D03,FIN,Finance Manager,82000,2021-02-18,M,Kiev,Active,
+E1180,Bohdan Polishchuk,D08,Юридичний,Paralegal,36 000 грн,06.10.2022,Ч,odesa,active,0
+E1181,Mykhailo Savchenko,D08,Юридичний,Compliance Specialist,UAH 71000,23/10/2024,Unknown,Remote,working,3
+E1182,Anna Lysenko,D02,Marketng,PPC Specialist,"46,000",10/10/2016,,remote,Звільнений,
+E1183,Sofia Kozak,D03,finance,Finance Manager,76000,27/04/2026,жінка,Dnipro,ACTIVE,4
+E1184,Viktoriia Moroz,D06,Operational,Operations Manager,55000,27/03/2023,female,Київ,Active,0
+E1185,Serhii Rudenko,D01,SALES,Account Executive,48 000 грн,21/05/2020,,KHARKIV,active,0
+E1186,Vladyslav Koval,D04,HR,Onboarding Specialist,"30,000",08.02.2021,чоловік,Київ,ACTIVE,3
+E1187,Tetiana Shevchenko,D05,Tech,System Administrator,55000,2023-04-08,Woman,Odessa,terminated,2
+ ,Oleksandr Savchenko,D05,I.T.,Software Engineer,77000,08/03/2023,,Odesa,working,4
+E1189,Anastasiia Tkachenko,D07,client support,Technical Support Specialist,32000,2025/10/11,F,dnipro,ACTIVE,2
+E1190,Mykhailo Moroz,D02,Marketing,Content Manager,34000,12/12/2019,чоловік,remote,ACTIVE,4
+E1191,Maria Koval,D08,Legl,Legal Counsel,58000,10/05/2020,жінка,remote,working,3
+E1192,Yurii Moroz,D04,hr,Onboarding Specialist,UAH 38000,02/05/2018,,Online,Active,3
+E1193,Yuliia Rudenko,D07,Customer Support,Technical Support Specialist,UAH 37000,29/08/2020,Ж,lviv,Active,
+E1194,Maksym Rudenko,D05,it,QA Engineer,51000,03/08/2024,чоловік,KYIV,Active,
+E1195,Anastasiia Savchenko,D05,Information Technology,QA Engineer,60000,01.05.2023,female,Kharkiv,Активний,4
+E1196,Kateryna Marchenko,D03,Finance,Finance Manager,88000,19.10.2020,жінка,kyiv,active,3
+E1197,Taras Rudenko,D07,Customer Support,Customer Success Manager,"47,000",2025/08/15,Man,Kharkiv,active,5
+E1198,Tetiana Lysenko,D08,Law,Legal Counsel,90 000 грн,16.04.2025,,Одеса,active,4
+E1199,Oleksandr Moroz,D05,Information Technology,System Administrator,UAH 54000,02/13/2019,Ч,Дніпро,ACTIVE,2
+E1020,Viktoriia Lysenko,D06,Операції,Procurement Specialist,UAH 44000,03/28/2023,Ж,odesa,Active,5

@@ -1,0 +1,200 @@
+﻿employee_id,full_name,department_id,department_name,job_title,salary,hire_date,gender,city,employment_status,performance_score,needs_review,issue_flags,review_notes,raw_row,review_priority,hire_date_ambiguous,hire_date_raw
+E1001,Iryna Lysenko,D06,Operations,Procurement Specialist,32000.0,2016-05-10,Female,Lviv,Active,6,Yes,Performance score outside assumed 1-5,value 6 kept; scale not documented,2,Low,No,2016-05-10
+E1002,Yurii Rudenko,D05,IT,Software Engineer,91000.0,2017-10-15,Not specified,Remote,Active,5,Yes,Salary high outlier (review),,3,High,No,15/10/2017
+E1003,Oleksandr Kravchenko,D02,Marketing,Marketing Specialist,48000.0,2024-03-07,Male,Kyiv,Terminated,0,Yes,Ambiguous dd/mm vs mm/dd; Performance score outside assumed 1-5,check source format; value 0 kept; scale not documented,4,Medium,Yes,07/03/2024
+E1004,Anastasiia Koval,D01,Sales,Sales Representative,29000.0,2025-08-04,Female,Kharkiv,On leave,4,No,,,5,None,No,04.08.2025
+E1005,Maksym Moroz,D05,IT,Software Engineer,69000.0,2021-12-27,Male,Odesa,Active,2,No,,,6,None,No,27.12.2021
+E1006,Andrii Tkachenko,D03,Finance,Accountant,54000.0,2026-03-29,Male,Remote,Active,4,No,,,7,None,No,2026/03/29
+E1007,Dmytro Tkachenko,D06,Operations,Office Manager,32000.0,2020-10-20,Male,Lviv,Active,6,Yes,Performance score outside assumed 1-5,value 6 kept; scale not documented,8,Low,No,2020/10/20
+E1008,Olena Bondarenko,D08,Legal,Paralegal,41000.0,2020-04-12,Female,Kyiv,Active,4,No,,,9,None,No,2020/04/12
+E1009,Daria Marchenko,D08,Legal,Legal Counsel,76000.0,2024-05-02,Not specified,Remote,Active,4,Yes,Ambiguous dd/mm vs mm/dd; Gender missing,check source format,10,Medium,Yes,02/05/2024
+E1010,Dmytro Rudenko,D08,Legal,Contract Manager,63000.0,2021-06-24,Male,Lviv,Active,6,Yes,ID duplicated; Performance score outside assumed 1-5,same ID used by different people; suggested ID E1010; value 6 kept; scale not documented,11,High,No,2021-06-24
+E1011,Maksym Koval,D03,Finance,Financial Analyst,67000.0,2021-04-30,Not specified,Kyiv,Active,6,Yes,Performance score outside assumed 1-5,value 6 kept; scale not documented,12,Low,No,2021/04/30
+E1012,Yurii Tkachenko,D07,Customer Support,Support Team Lead,,2023-04-15,Not specified,Kharkiv,On leave,4,Yes,Salary zero; Gender missing,,13,High,No,04/15/2023
+E1013,Nadiia Rudenko,D02,Marketing,Marketing Specialist,37000.0,2023-01-28,Female,Odesa,Active,4,No,,,14,None,No,2023-01-28
+E1014,Maksym Tkachenko,D07,Customer Support,Support Team Lead,43000.0,2024-10-18,Not specified,Odesa,Active,0,Yes,Gender missing; Performance score outside assumed 1-5,value 0 kept; scale not documented,15,Low,No,18/10/2024
+E1015,Roman Lysenko,D01,Sales,Sales Representative,26000.0,2019-10-21,Male,Dnipro,Active,2,No,,,16,None,No,2019-10-21
+E1016,Roman Tkachenko,D05,IT,System Administrator,56000.0,2025-08-07,Male,Lviv,Terminated,2,No,,,17,None,No,2025/08/07
+E1017,Roman Tkachenko,D08,Legal,Contract Manager,56000.0,2020-05-18,Male,Dnipro,Active,1,No,,,18,None,No,05/18/2020
+E1018,Tetiana Tkachenko,D06,Operations,Office Manager,35000.0,,Female,Lviv,Active,0,Yes,Invalid date; Performance score outside assumed 1-5,value 0 kept; scale not documented,19,High,No,31/02/2024
+E1019,Iryna Bondarenko,D05,IT,Software Engineer,67000.0,2020-07-11,Not specified,Kyiv,Terminated,2,Yes,Gender missing,,20,Low,No,2020-07-11
+E1020,Viktoriia Lysenko,D06,Operations,Procurement Specialist,44000.0,2023-03-28,Female,Odesa,Active,5,No,,,21,None,No,03/28/2023
+E1021,Yuliia Rudenko,D01,Sales,Sales Manager,54000.0,2020-02-22,Not specified,Kyiv,Terminated,3,No,,,22,None,No,02/22/2020
+E1022,Nadiia Moroz,D06,Operations,Operations Manager,59000.0,2024-04-28,Not specified,Remote,Terminated,5,No,,,23,None,No,2024/04/28
+E1023,Daria Rudenko,D06,Operations,Logistics Coordinator,36000.0,2025-04-20,Not specified,Remote,Active,1,No,,,24,None,No,04/20/2025
+E1024,Mykhailo Lysenko,D07,Customer Support,Support Team Lead,37000.0,2022-02-12,Male,Remote,Terminated,2,No,,,25,None,No,2022-02-12
+E1025,Maria Tkachenko,D05,IT,QA Engineer,56000.0,2025-11-30,Female,Odesa,Terminated,2,No,,,26,None,No,30/11/2025
+E1026,Anastasiia Kravchenko,D07,Customer Support,Technical Support Specialist,53000.0,2025-02-02,Female,Kyiv,Terminated,4,No,,,27,None,No,02.02.2025
+E1027,Sofia Kravchenko,D04,HR,Onboarding Specialist,32000.0,2018-03-02,Female,Lviv,Active,4,Yes,Ambiguous dd/mm vs mm/dd,check source format,28,Medium,Yes,02/03/2018
+E1028,Andrii Moroz,D08,Legal,Compliance Specialist,59000.0,2018-12-05,Not specified,Remote,Terminated,1,Yes,Gender missing,,29,Low,No,05.12.2018
+E1029,Vladyslav Kozak,D01,Sales,Sales Representative,,2016-06-30,Male,Remote,Active,0,Yes,Salary missing; Performance score outside assumed 1-5,value 0 kept; scale not documented,30,High,No,30/06/2016
+E1030,Viktoriia Kravchenko,D06,Operations,Procurement Specialist,43000.0,2021-08-09,Female,Dnipro,Terminated,2,Yes,Ambiguous dd/mm vs mm/dd,check source format,31,Medium,Yes,09/08/2021
+E1031,Yurii Polishchuk,D04,HR,Recruiter,44000.0,2020-07-21,Male,Lviv,Active,3,No,,,32,None,No,2020/07/21
+E1032,Roman Moroz,D02,Marketing,Content Manager,28000.0,2016-12-13,Male,Dnipro,Active,,Yes,Performance score missing,,33,Low,No,12/13/2016
+E1033,Iryna Shevchenko,D01,Sales,Sales Representative,26000.0,2016-10-25,Female,Lviv,Terminated,,Yes,department_id/name mismatch; Performance score missing,"id says Legal, name says Sales; resolved by job_title ""Sales Representative"" -> Sales",34,High,No,25/10/2016
+E1034,Iryna Moroz,D06,Operations,Office Manager,31000.0,2025-01-06,Female,Dnipro,Active,2,No,,,35,None,No,2025/01/06
+E1035,Yurii Rudenko,D03,Finance,Finance Manager,83000.0,2025-12-30,Male,Lviv,On leave,0,Yes,Performance score outside assumed 1-5,value 0 kept; scale not documented,36,Low,No,30/12/2025
+E1036,Maksym Savchenko,D07,Customer Support,Technical Support Specialist,37000.0,2024-09-20,Not specified,Lviv,Active,4,Yes,Gender missing,,37,Low,No,2024/09/20
+E1037,Bohdan Rudenko,D05,IT,Software Engineer,66000.0,2017-09-17,Male,Odesa,Active,3,No,,,38,None,No,17.09.2017
+E1038,Yuliia Polishchuk,D04,HR,Onboarding Specialist,41000.0,2025-11-16,Female,Kyiv,Active,0,Yes,Performance score outside assumed 1-5,value 0 kept; scale not documented,39,Low,No,2025/11/16
+E1039,Ivan Lysenko,D08,Legal,Paralegal,32000.0,2019-01-22,Not specified,Dnipro,Active,0,Yes,Gender missing; Performance score outside assumed 1-5,value 0 kept; scale not documented,40,Low,No,22/01/2019
+E1040,Nadiia Rudenko,D04,HR,Recruiter,33000.0,2016-04-21,Female,Dnipro,Active,4,No,,,41,None,No,2016-04-21
+E1041,Bohdan Tkachenko,D07,Customer Support,Customer Support Specialist,30000.0,2025-04-30,Male,Odesa,Active,3,No,,,42,None,No,30/04/2025
+E1042,Viktoriia Koval,D01,Sales,Sales Manager,54000.0,2018-03-27,Female,Odesa,On leave,1,No,,,43,None,No,2018-03-27
+E1043,Daria Marchenko,D02,Marketing,PPC Specialist,,2024-05-21,Not specified,Dnipro,Active,0,Yes,Salary negative; Performance score outside assumed 1-5,value 0 kept; scale not documented,44,High,No,2024-05-21
+E1044,Yuliia Koval,D05,IT,System Administrator,56000.0,2019-05-20,Not specified,Dnipro,Active,4,No,,,45,None,No,2019/05/20
+E1010,Mykhailo Kravchenko,D04,HR,People Partner,46000.0,2020-01-23,Not specified,Kyiv,Active,4,Yes,ID duplicated,same ID used by different people; suggested ID E1045,46,High,No,23/01/2020
+E1010,Ivan Kozak,D07,Customer Support,Technical Support Specialist,38000.0,2021-01-20,Male,Dnipro,Active,4,Yes,ID duplicated,same ID used by different people; suggested ID E1046,47,High,No,20.01.2021
+E1047,Dmytro Savchenko,D06,Operations,Operations Manager,56000.0,2022-07-09,Male,Dnipro,Active,5,Yes,Ambiguous dd/mm vs mm/dd,check source format,48,Medium,Yes,09/07/2022
+E1048,Roman Rudenko,D08,Legal,Contract Manager,62000.0,2017-01-16,Male,Remote,Terminated,,Yes,Performance score missing,,49,Low,No,01/16/2017
+E1049,Serhii Kravchenko,D03,Finance,Payroll Specialist,34000.0,2021-01-02,Not specified,Dnipro,Active,6,Yes,Ambiguous dd/mm vs mm/dd; Performance score outside assumed 1-5,check source format; value 6 kept; scale not documented,50,Medium,Yes,02/01/2021
+E1050,Bohdan Marchenko,D02,Marketing,Content Manager,45000.0,2019-02-06,Not specified,Kyiv,Active,4,Yes,Gender missing,,51,Low,No,2019/02/06
+E1051,Dmytro Melnyk,D08,Legal,Compliance Specialist,38000.0,2016-08-11,Male,Lviv,Active,6,Yes,Performance score outside assumed 1-5,value 6 kept; scale not documented,52,Low,No,2016/08/11
+E1052,Roman Kravchenko,D01,Sales,Sales Representative,26000.0,2021-05-10,Male,Dnipro,On leave,1,No,,,53,None,No,2021-05-10
+E1053,Nadiia Melnyk,D01,Sales,Sales Manager,47000.0,2020-08-31,Female,Lviv,Active,4,No,,,54,None,No,2020/08/31
+E1054,Taras Polishchuk,D07,Customer Support,Technical Support Specialist,34000.0,2024-04-19,Male,Dnipro,Active,0,Yes,Performance score outside assumed 1-5,value 0 kept; scale not documented,55,Low,No,2024-04-19
+E1055,Iryna Shevchenko,D06,Operations,Logistics Coordinator,33000.0,2018-06-08,Female,Kharkiv,Active,0,Yes,department_id missing; Ambiguous dd/mm vs mm/dd; Performance score outside assumed 1-5,id filled from department_name -> D06; check source format; value 0 kept; scale not documented,56,Medium,Yes,08/06/2018
+E1056,Taras Marchenko,D01,Sales,Sales Representative,40000.0,2026-09-03,Not specified,Remote,Active,6,Yes,Ambiguous dd/mm vs mm/dd; Performance score outside assumed 1-5,check source format; value 6 kept; scale not documented,57,Medium,Yes,03/09/2026
+E1057,Sofia Lysenko,D02,Marketing,Content Manager,34000.0,2021-07-15,Female,Dnipro,Active,4,No,,,58,None,No,15/07/2021
+E1058,Kateryna Moroz,D07,Customer Support,Customer Success Manager,59000.0,2024-07-29,Female,Kyiv,On leave,0,Yes,Performance score outside assumed 1-5,value 0 kept; scale not documented,59,Low,No,07/29/2024
+E1059,Oleksandr Moroz,D05,IT,QA Engineer,59000.0,2019-09-27,Not specified,Lviv,Active,2,No,,,60,None,No,09/27/2019
+E1060,Mykhailo Shevchenko,D04,HR,People Partner,50000.0,2020-07-13,Male,Remote,On leave,3,No,,,61,None,No,2020/07/13
+E1061,Yurii Savchenko,D04,HR,People Partner,62000.0,2026-05-27,Male,Kharkiv,Active,4,No,,,62,None,No,05/27/2026
+E1062,Tetiana Rudenko,D01,Sales,Account Executive,40000.0,2017-04-26,Female,Remote,Active,4,No,,,63,None,No,26.04.2017
+E1063,Sofia Rudenko,D06,Operations,Office Manager,27000.0,2025-11-10,Female,Dnipro,Active,4,No,,,64,None,No,10.11.2025
+E1064,Ivan Melnyk,D04,HR,People Partner,62000.0,2017-08-31,Male,Kyiv,Active,0,Yes,Performance score outside assumed 1-5,value 0 kept; scale not documented,65,Low,No,31/08/2017
+E1065,Maksym Lysenko,D04,HR,Onboarding Specialist,31000.0,2020-08-09,Male,Dnipro,Terminated,4,No,,,66,None,No,2020-08-09
+E1066,Daria Kozak,D04,HR,Onboarding Specialist,,2020-12-08,Female,Kyiv,Terminated,2,Yes,Salary zero,,67,High,No,2020-12-08
+E1067,Serhii Kravchenko,D07,Customer Support,Support Team Lead,56000.0,2019-09-07,Male,Kyiv,Active,4,No,,,68,None,No,2019/09/07
+E1068,Taras Melnyk,D07,Customer Support,Customer Support Specialist,36000.0,2024-07-11,Not specified,Lviv,On leave,2,Yes,Gender missing,,69,Low,No,2024-07-11
+E1069,Bohdan Kravchenko,D08,Legal,Compliance Specialist,60000.0,2023-08-24,Male,Kyiv,Active,4,No,,,70,None,No,24.08.2023
+E1070,Tetiana Tkachenko,D06,Operations,Logistics Coordinator,42000.0,2016-02-08,Not specified,Dnipro,Active,5,Yes,Ambiguous dd/mm vs mm/dd,check source format,71,Medium,Yes,08/02/2016
+E1071,Ivan Melnyk,D01,Sales,Sales Representative,36000.0,2020-04-11,Male,Remote,Active,4,No,,,72,None,No,2020/04/11
+E1072,Serhii Shevchenko,D08,Legal,Legal Counsel,69000.0,2025-04-05,Male,Remote,Active,1,Yes,Ambiguous dd/mm vs mm/dd,check source format,73,Medium,Yes,05/04/2025
+E1073,Taras Moroz,D02,Marketing,Content Manager,38000.0,2016-05-16,Not specified,Remote,Terminated,1,No,,,74,None,No,2016/05/16
+E1074,Iryna Marchenko,D08,Legal,Paralegal,34000.0,2019-01-21,Female,Lviv,Active,3,No,,,75,None,No,21.01.2019
+E1075,Iryna Marchenko,D07,Customer Support,Customer Support Specialist,40000.0,2024-11-12,Female,Dnipro,Active,4,Yes,Ambiguous dd/mm vs mm/dd,check source format,76,Medium,Yes,12/11/2024
+E1076,Yurii Kravchenko,D02,Marketing,Content Manager,30000.0,2025-11-30,Male,Kharkiv,Active,4,No,,,77,None,No,2025/11/30
+E1077,Oleksandr Bondarenko,D06,Operations,Procurement Specialist,28000.0,,Male,Remote,Active,,Yes,Invalid date; Performance score missing,,78,High,No,not a date
+E1078,Ivan Bondarenko,D04,HR,Onboarding Specialist,37000.0,2019-02-19,Not specified,Kharkiv,Active,2,No,,,79,None,No,2019-02-19
+E1079,Anastasiia Rudenko,D05,IT,QA Engineer,72000.0,2018-02-16,Not specified,Kyiv,Active,3,Yes,Gender missing,,80,Low,No,2018-02-16
+E1080,Maksym Bondarenko,D06,Operations,Operations Manager,77000.0,2022-03-20,Male,Kyiv,Terminated,4,No,,,81,None,No,20.03.2022
+E1081,Iryna Rudenko,D04,HR,HR Specialist,32000.0,2016-04-15,Female,Odesa,Active,3,No,,,82,None,No,15.04.2016
+E1082,Iryna Lysenko,D05,IT,Software Engineer,74000.0,2021-10-01,Female,Odesa,Active,2,Yes,Ambiguous dd/mm vs mm/dd,check source format,83,Medium,Yes,01/10/2021
+E1083,Serhii Melnyk,D05,IT,Data Analyst,56000.0,2020-10-12,Not specified,Remote,Terminated,1,Yes,Gender missing,,84,Low,No,2020-10-12
+E1084,Tetiana Kozak,D08,Legal,Contract Manager,60000.0,2022-09-12,Female,Kyiv,Active,6,Yes,department_id/name mismatch; Performance score outside assumed 1-5,"id says Finance, name says Legal; resolved by job_title ""Contract Manager"" -> Legal; value 6 kept; scale not documented",85,High,No,2022/09/12
+E1085,Bohdan Lysenko,D06,Operations,Operations Manager,72000.0,2021-01-31,Not specified,Remote,Active,4,Yes,Gender missing,,86,Low,No,31/01/2021
+E1086,Maksym Koval,D05,IT,QA Engineer,41000.0,2024-07-05,Not specified,Lviv,Active,2,Yes,Ambiguous dd/mm vs mm/dd,check source format,87,Medium,Yes,05/07/2024
+E1087,Yuliia Kravchenko,D05,IT,QA Engineer,79000.0,2019-03-24,Female,Remote,Active,4,No,,,88,None,No,2019/03/24
+E1088,Maksym Koval,D05,IT,Software Engineer,74000.0,2025-01-19,Male,Remote,Active,2,No,,,89,None,No,19/01/2025
+E1089,Yurii Melnyk,D06,Operations,Operations Manager,50000.0,2026-02-05,Not specified,Kharkiv,Active,5,Yes,Ambiguous dd/mm vs mm/dd,check source format,90,Medium,Yes,05/02/2026
+E1090,Anastasiia Moroz,D07,Customer Support,Technical Support Specialist,50000.0,2020-03-20,Female,Kyiv,Active,2,No,,,91,None,No,20/03/2020
+E1091,Iryna Marchenko,D04,HR,HR Specialist,40000.0,2020-10-02,Female,Kyiv,Active,2,Yes,Ambiguous dd/mm vs mm/dd,check source format,92,Medium,Yes,02/10/2020
+E1092,Oleksandr Melnyk,D03,Finance,Financial Analyst,54000.0,2019-06-17,Male,Odesa,Active,0,Yes,Performance score outside assumed 1-5,value 0 kept; scale not documented,93,Low,No,2019-06-17
+E1093,Tetiana Melnyk,D01,Sales,Sales Representative,28000.0,2017-12-20,Female,Lviv,Active,1,No,,,94,None,No,20.12.2017
+E1094,Olena Polishchuk,D05,IT,Data Analyst,41000.0,2022-06-06,Not specified,Dnipro,Active,2,Yes,Ambiguous dd/mm vs mm/dd; Gender missing,check source format,95,Medium,Yes,06/06/2022
+E1095,Ivan Kravchenko,D04,HR,Recruiter,250000.0,2020-06-28,Male,Kharkiv,Active,2,Yes,Salary extreme high outlier,,96,High,No,2020/06/28
+E1096,Daria Moroz,D07,Customer Support,Customer Success Manager,38000.0,2019-02-12,Female,Lviv,Terminated,6,Yes,Ambiguous dd/mm vs mm/dd; Performance score outside assumed 1-5,check source format; value 6 kept; scale not documented,97,Medium,Yes,12/02/2019
+E1097,Tetiana Marchenko,D01,Sales,Account Executive,52000.0,2023-01-16,Not specified,Lviv,On leave,2,Yes,Gender missing,,98,Low,No,16/01/2023
+E1098,Dmytro Savchenko,D05,IT,QA Engineer,50000.0,2019-12-12,Male,Remote,Active,5,No,,,99,None,No,2019/12/12
+E1099,Viktoriia Koval,D05,IT,QA Engineer,54000.0,2022-03-20,Female,Odesa,Active,6,Yes,Performance score outside assumed 1-5,value 6 kept; scale not documented,100,Low,No,2022-03-20
+E1100,Oleksandr Marchenko,D04,HR,Recruiter,54000.0,2023-03-31,Male,Kyiv,Active,3,No,,,101,None,No,31.03.2023
+E1101,Serhii Polishchuk,D08,Legal,Contract Manager,53000.0,2024-06-11,Male,Odesa,Active,3,Yes,Ambiguous dd/mm vs mm/dd,check source format,102,Medium,Yes,11/06/2024
+E10A2,Taras Kozak,D05,IT,QA Engineer,65000.0,2017-02-08,Not specified,Odesa,Active,3,Yes,ID invalid; Ambiguous dd/mm vs mm/dd,suggested ID E1102; check source format,103,High,Yes,08/02/2017
+E1103,Yurii Marchenko,D06,Operations,Procurement Specialist,39000.0,2024-04-14,Male,Kharkiv,Active,3,No,,,104,None,No,2024/04/14
+E1104,Maria Marchenko,D04,HR,People Partner,55000.0,2019-04-26,Female,Lviv,Active,4,No,,,105,None,No,2019-04-26
+E1105,Dmytro Bondarenko,D01,Sales,Account Executive,39000.0,2016-06-27,Male,Kharkiv,Active,0,Yes,Performance score outside assumed 1-5,value 0 kept; scale not documented,106,Low,No,27/06/2016
+E1106,Tetiana Marchenko,D06,Operations,Logistics Coordinator,45000.0,2022-05-25,Female,Kharkiv,Active,4,No,,,107,None,No,25/05/2022
+E1107,Tetiana Melnyk,D05,IT,Software Engineer,60000.0,2017-02-24,Not specified,Lviv,Active,,Yes,Performance score missing,,108,Low,No,2017/02/24
+E1108,Yuliia Koval,D07,Customer Support,Technical Support Specialist,51000.0,2026-06-08,Female,Kharkiv,Terminated,4,No,,,109,None,No,2026-06-08
+E1109,Maksym Shevchenko,D05,IT,System Administrator,48000.0,2024-11-15,Male,Kyiv,Active,2,No,,,110,None,No,15.11.2024
+E1110,Roman Kozak,D08,Legal,Contract Manager,44000.0,2022-02-25,Male,Remote,Terminated,5,No,,,111,None,No,2022/02/25
+E1111,Kateryna Polishchuk,D07,Customer Support,Customer Success Manager,54000.0,2025-05-20,Female,Kyiv,Active,0,Yes,Performance score outside assumed 1-5,value 0 kept; scale not documented,112,Low,No,20/05/2025
+E1112,Tetiana Polishchuk,D06,Operations,Logistics Coordinator,26000.0,2023-06-30,Female,Remote,Active,0,Yes,Performance score outside assumed 1-5,value 0 kept; scale not documented,113,Low,No,2023-06-30
+E1113,Andrii Moroz,D08,Legal,Legal Counsel,68000.0,2020-01-02,Male,Dnipro,Active,3,No,,,114,None,No,2020-01-02
+E1114,Mykhailo Kravchenko,D07,Customer Support,Support Team Lead,57000.0,2023-10-19,Male,Kyiv,Active,3,No,,,115,None,No,19/10/2023
+E1115,Anna Marchenko,D01,Sales,Sales Manager,41000.0,2021-10-12,Female,Odesa,On leave,1,Yes,Ambiguous dd/mm vs mm/dd,check source format,116,Medium,Yes,12/10/2021
+E1116,Andrii Moroz,D01,Sales,Account Executive,43000.0,2020-06-26,Male,Odesa,Active,2,No,,,117,None,No,26/06/2020
+E1117,Oleksandr Lysenko,D05,IT,QA Engineer,57000.0,2018-01-09,Male,Kharkiv,On leave,4,No,,,118,None,No,2018/01/09
+E1118,Taras Lysenko,D01,Sales,Sales Representative,,2016-06-22,Male,Odesa,Active,,Yes,Salary missing; Performance score missing,,119,High,No,06/22/2016
+E1119,Andrii Kravchenko,D06,Operations,Operations Manager,63000.0,2022-10-24,Not specified,Remote,Active,3,No,,,120,None,No,24/10/2022
+E1120,Olena Kozak,D03,Finance,Payroll Specialist,29000.0,2024-07-22,Not specified,Dnipro,Active,,Yes,Gender missing; Performance score missing,,121,Low,No,2024-07-22
+E1121,Anna Lysenko,D04,HR,People Partner,41000.0,2017-04-27,Female,Lviv,Terminated,6,Yes,Performance score outside assumed 1-5,value 6 kept; scale not documented,122,Low,No,04/27/2017
+E1122,Iryna Koval,D08,Legal,Paralegal,30000.0,2025-06-25,Female,Lviv,Terminated,,Yes,Performance score missing,,123,Low,No,06/25/2025
+E1123,Yurii Lysenko,D05,IT,QA Engineer,59000.0,2018-04-03,Not specified,Lviv,Active,3,No,,,124,None,No,03.04.2018
+E1124,Tetiana Kozak,D04,HR,People Partner,57000.0,2024-01-15,Not specified,Dnipro,Active,2,Yes,Gender missing,,125,Low,No,15/01/2024
+E1125,Iryna Savchenko,D07,Customer Support,Support Team Lead,42000.0,2025-04-18,Not specified,Odesa,Active,6,Yes,Gender missing; Performance score outside assumed 1-5,value 6 kept; scale not documented,126,Low,No,2025/04/18
+E1126,Tetiana Bondarenko,D05,IT,Data Analyst,51000.0,2021-10-26,Female,Kharkiv,On leave,4,No,,,127,None,No,10/26/2021
+E1127,Nadiia Kozak,D06,Operations,Procurement Specialist,41000.0,2022-07-06,Not specified,Lviv,Active,6,Yes,Performance score outside assumed 1-5,value 6 kept; scale not documented,128,Low,No,06.07.2022
+E1128,Anna Moroz,D04,HR,HR Specialist,51000.0,2022-06-01,Female,Kyiv,Active,5,Yes,Ambiguous dd/mm vs mm/dd,check source format,129,Medium,Yes,01/06/2022
+E1129,Roman Tkachenko,D07,Customer Support,Customer Success Manager,69000.0,2016-09-02,Male,Remote,Active,5,No,,,130,None,No,02.09.2016
+E1130,Viktoriia Lysenko,D05,IT,Software Engineer,102000.0,2020-02-26,Not specified,Odesa,Active,3,Yes,Gender missing; Salary high outlier (review),,131,High,No,2020/02/26
+E1131,Iryna Koval,D03,Finance,Payroll Specialist,31000.0,2025-09-14,Female,Dnipro,Active,4,No,,,132,None,No,14.09.2025
+E1132,Roman Shevchenko,D02,Marketing,SEO Specialist,38000.0,2018-09-13,Male,Dnipro,Active,4,Yes,department_id missing,id filled from department_name -> D02,133,Low,No,13.09.2018
+E1133,Anna Koval,D01,Sales,Business Development Manager,66000.0,2020-09-07,Not specified,Odesa,Active,5,Yes,Ambiguous dd/mm vs mm/dd,check source format,134,Medium,Yes,07/09/2020
+E1134,Oleksandr Polishchuk,D05,IT,QA Engineer,52000.0,2022-12-27,Male,Kharkiv,Terminated,6,Yes,Performance score outside assumed 1-5,value 6 kept; scale not documented,135,Low,No,2022/12/27
+E1135,Nadiia Rudenko,D04,HR,People Partner,43000.0,2024-01-01,Female,Lviv,Active,1,Yes,Ambiguous dd/mm vs mm/dd,check source format,136,Medium,Yes,01/01/2024
+E1136,Viktoriia Bondarenko,D02,Marketing,PPC Specialist,41000.0,2022-08-28,Not specified,Odesa,Terminated,0,Yes,Gender missing; Performance score outside assumed 1-5,value 0 kept; scale not documented,137,Low,No,08/28/2022
+E1137,Bohdan Moroz,D06,Operations,Office Manager,29000.0,2026-01-29,Male,Kyiv,Active,4,No,,,138,None,No,2026-01-29
+E1138,Nadiia Savchenko,D08,Legal,Contract Manager,46000.0,2023-08-20,Female,Remote,Active,0,Yes,Performance score outside assumed 1-5,value 0 kept; scale not documented,139,Low,No,20.08.2023
+E1139,Yuliia Lysenko,D02,Marketing,Content Manager,28000.0,2025-10-15,Female,Dnipro,Terminated,6,Yes,Performance score outside assumed 1-5,value 6 kept; scale not documented,140,Low,No,2025-10-15
+E1140,Sofia Rudenko,D05,IT,System Administrator,47000.0,2024-01-31,Female,Odesa,Active,3,No,,,141,None,No,01/31/2024
+E1141,Serhii Lysenko,D08,Legal,Compliance Specialist,,2019-11-29,Male,Lviv,Active,,Yes,Salary negative; Performance score missing,,142,High,No,2019/11/29
+E1142,Dmytro Melnyk,D02,Marketing,SEO Specialist,32000.0,2023-10-05,Male,Dnipro,Terminated,2,Yes,Ambiguous dd/mm vs mm/dd,check source format,143,Medium,Yes,05/10/2023
+E1143,Daria Bondarenko,D02,Marketing,Content Manager,27000.0,2023-07-06,Not specified,Kharkiv,Active,0,Yes,Performance score outside assumed 1-5,value 0 kept; scale not documented,144,Low,No,2023/07/06
+E1144,Tetiana Shevchenko,D01,Sales,Business Development Manager,82000.0,2025-11-16,Not specified,Kyiv,Active,3,Yes,Gender missing,,145,Low,No,16/11/2025
+E1145,Sofia Rudenko,D04,HR,HR Specialist,39000.0,2025-05-23,Not specified,Remote,Active,1,No,,,146,None,No,23.05.2025
+E1146,Taras Kozak,D02,Marketing,Marketing Specialist,35000.0,2023-03-11,Male,Kyiv,Active,3,No,,,147,None,No,2023/03/11
+E1147,Maria Bondarenko,D07,Customer Support,Customer Success Manager,62000.0,2024-05-04,Female,Lviv,Active,5,Yes,Ambiguous dd/mm vs mm/dd,check source format,148,Medium,Yes,04/05/2024
+E1148,Oleksandr Polishchuk,D02,Marketing,SEO Specialist,48000.0,2026-06-30,Male,Kharkiv,Active,3,No,,,149,None,No,30.06.2026
+E1149,Ivan Kozak,D03,Finance,Payroll Specialist,29000.0,2023-06-28,Not specified,Odesa,Active,3,Yes,Gender missing,,150,Low,No,2023-06-28
+E1150,Viktoriia Melnyk,D04,HR,People Partner,46000.0,2024-05-20,Female,Remote,Active,3,No,,,151,None,No,2024/05/20
+E1151,Roman Marchenko,D08,Legal,Contract Manager,41000.0,,Not specified,Lviv,Active,,Yes,Invalid date; Performance score missing,,152,High,No,not a date
+E1152,Mykhailo Savchenko,D08,Legal,Contract Manager,48000.0,2017-01-07,Male,Lviv,Active,4,No,,,153,None,No,2017/01/07
+E1153,Daria Savchenko,D02,Marketing,SEO Specialist,54000.0,2018-11-08,Female,Kharkiv,Active,5,No,,,154,None,No,2018-11-08
+E1154,Daria Shevchenko,D01,Sales,Sales Representative,37000.0,2018-01-07,Female,Remote,Active,,Yes,Performance score missing,,155,Low,No,07.01.2018
+E1155,Oleksandr Moroz,D08,Legal,Paralegal,38000.0,2019-11-25,Male,Dnipro,Active,6,Yes,Performance score outside assumed 1-5,value 6 kept; scale not documented,156,Low,No,2019-11-25
+E1156,Roman Moroz,D05,IT,Data Analyst,74000.0,2018-07-29,Male,Kyiv,Active,4,No,,,157,None,No,29.07.2018
+,Taras Marchenko,D03,Finance,Financial Analyst,77000.0,2022-08-29,Male,Remote,Active,4,Yes,ID missing,suggested ID E1157 (sequence),158,High,No,2022-08-29
+E1158,Daria Tkachenko,D03,Finance,Finance Manager,70000.0,2019-03-30,Female,Dnipro,Active,1,No,,,159,None,No,30.03.2019
+E1159,Viktoriia Rudenko,D05,IT,Software Engineer,81000.0,2022-08-20,Female,Odesa,Active,5,No,,,160,None,No,20.08.2022
+E1160,Vladyslav Bondarenko,D05,IT,QA Engineer,44000.0,2018-12-07,Male,Remote,Active,6,Yes,department_id/name mismatch; Ambiguous dd/mm vs mm/dd; Performance score outside assumed 1-5,"id says Finance, name says IT; resolved by job_title ""QA Engineer"" -> IT; check source format; value 6 kept; scale not documented",161,High,Yes,07/12/2018
+E1161,Serhii Bondarenko,D08,Legal,Paralegal,35000.0,2016-11-19,Not specified,Dnipro,Active,5,No,,,162,None,No,19/11/2016
+E1162,Yurii Kozak,D07,Customer Support,Customer Support Specialist,30000.0,2022-08-03,Male,Odesa,Terminated,2,No,,,163,None,No,2022/08/03
+E1163,Kateryna Lysenko,D07,Customer Support,Customer Success Manager,42000.0,2023-11-22,Female,Kyiv,Active,,Yes,Performance score missing,,164,Low,No,22.11.2023
+E1164,Mykhailo Kravchenko,D04,HR,Onboarding Specialist,30000.0,2021-03-23,Not specified,Dnipro,Terminated,3,Yes,Gender missing,,165,Low,No,2021-03-23
+E1165,Anastasiia Bondarenko,D04,HR,HR Specialist,26000.0,2020-06-09,Female,Kharkiv,Active,6,Yes,Ambiguous dd/mm vs mm/dd; Performance score outside assumed 1-5,check source format; value 6 kept; scale not documented,166,Medium,Yes,09/06/2020
+E1166,Mykhailo Moroz,D03,Finance,Accountant,34000.0,2021-07-02,Not specified,Dnipro,Active,,Yes,Ambiguous dd/mm vs mm/dd; Performance score missing,check source format,167,Medium,Yes,02/07/2021
+E1167,Mykhailo Shevchenko,D02,Marketing,SEO Specialist,42000.0,2016-01-27,Not specified,Lviv,Active,2,No,,,168,None,No,27/01/2016
+E1168,Bohdan Shevchenko,D06,Operations,Logistics Coordinator,37000.0,2016-03-05,Male,Kharkiv,Active,0,Yes,Performance score outside assumed 1-5,value 0 kept; scale not documented,169,Low,No,2016-03-05
+E1169,Andrii Rudenko,D01,Sales,Sales Representative,43000.0,2017-01-29,Male,Kharkiv,Active,4,No,,,170,None,No,2017/01/29
+E1170,Oleksandr Kravchenko,D06,Operations,Procurement Specialist,49000.0,2023-10-26,Male,Odesa,Active,,Yes,Performance score missing,,171,Low,No,26.10.2023
+E1171,Andrii Moroz,D01,Sales,Business Development Manager,46000.0,2020-12-11,Male,Kharkiv,Active,3,Yes,Ambiguous dd/mm vs mm/dd,check source format,172,Medium,Yes,11/12/2020
+E1172,Maksym Melnyk,D08,Legal,Contract Manager,45000.0,2016-05-14,Not specified,Remote,Active,5,No,,,173,None,No,14.05.2016
+E1173,Nadiia Tkachenko,D05,IT,Data Analyst,300000.0,2024-04-17,Female,Odesa,Active,4,Yes,Salary extreme high outlier,,174,High,No,17.04.2024
+E1174,Maksym Koval,D07,Customer Support,Customer Support Specialist,29000.0,2024-03-09,Male,Kyiv,Active,0,Yes,Ambiguous dd/mm vs mm/dd; Performance score outside assumed 1-5,check source format; value 0 kept; scale not documented,175,Medium,Yes,09/03/2024
+E1175,Viktoriia Kozak,D05,IT,System Administrator,51000.0,2018-10-06,Female,Dnipro,Active,2,No,,,176,None,No,2018-10-06
+E1176,Oleksandr Koval,D04,HR,Onboarding Specialist,28000.0,2019-01-09,Male,Odesa,Active,5,No,,,177,None,No,2019-01-09
+E1177,Olena Kravchenko,D05,IT,System Administrator,53000.0,2025-09-07,Female,Kyiv,Terminated,0,Yes,Ambiguous dd/mm vs mm/dd; Performance score outside assumed 1-5,check source format; value 0 kept; scale not documented,178,Medium,Yes,07/09/2025
+E1178,Maria Moroz,D04,HR,Recruiter,38000.0,2021-07-12,Not specified,Kharkiv,Active,3,No,,,179,None,No,12.07.2021
+E1179,Serhii Tkachenko,D03,Finance,Finance Manager,82000.0,2021-02-18,Male,Kyiv,Active,,Yes,Performance score missing,,180,Low,No,2021-02-18
+E1180,Bohdan Polishchuk,D08,Legal,Paralegal,36000.0,2022-10-06,Male,Odesa,Active,0,Yes,Performance score outside assumed 1-5,value 0 kept; scale not documented,181,Low,No,06.10.2022
+E1181,Mykhailo Savchenko,D08,Legal,Compliance Specialist,71000.0,2024-10-23,Not specified,Remote,Active,3,No,,,182,None,No,23/10/2024
+E1182,Anna Lysenko,D02,Marketing,PPC Specialist,46000.0,2016-10-10,Not specified,Remote,Terminated,,Yes,Ambiguous dd/mm vs mm/dd; Gender missing; Performance score missing,check source format,183,Medium,Yes,10/10/2016
+E1183,Sofia Kozak,D03,Finance,Finance Manager,76000.0,2026-04-27,Female,Dnipro,Active,4,No,,,184,None,No,27/04/2026
+E1184,Viktoriia Moroz,D06,Operations,Operations Manager,55000.0,2023-03-27,Female,Kyiv,Active,0,Yes,Performance score outside assumed 1-5,value 0 kept; scale not documented,185,Low,No,27/03/2023
+E1185,Serhii Rudenko,D01,Sales,Account Executive,48000.0,2020-05-21,Not specified,Kharkiv,Active,0,Yes,Gender missing; Performance score outside assumed 1-5,value 0 kept; scale not documented,186,Low,No,21/05/2020
+E1186,Vladyslav Koval,D04,HR,Onboarding Specialist,30000.0,2021-02-08,Male,Kyiv,Active,3,No,,,187,None,No,08.02.2021
+E1187,Tetiana Shevchenko,D05,IT,System Administrator,55000.0,2023-04-08,Female,Odesa,Terminated,2,No,,,188,None,No,2023-04-08
+,Oleksandr Savchenko,D05,IT,Software Engineer,77000.0,2023-03-08,Not specified,Odesa,Active,4,Yes,ID missing; Ambiguous dd/mm vs mm/dd; Gender missing,suggested ID E1188 (sequence); check source format,189,High,Yes,08/03/2023
+E1189,Anastasiia Tkachenko,D07,Customer Support,Technical Support Specialist,32000.0,2025-10-11,Female,Dnipro,Active,2,No,,,190,None,No,2025/10/11
+E1190,Mykhailo Moroz,D02,Marketing,Content Manager,34000.0,2019-12-12,Male,Remote,Active,4,Yes,Ambiguous dd/mm vs mm/dd,check source format,191,Medium,Yes,12/12/2019
+E1191,Maria Koval,D08,Legal,Legal Counsel,58000.0,2020-05-10,Female,Remote,Active,3,Yes,Ambiguous dd/mm vs mm/dd,check source format,192,Medium,Yes,10/05/2020
+E1192,Yurii Moroz,D04,HR,Onboarding Specialist,38000.0,2018-05-02,Not specified,Remote,Active,3,Yes,Ambiguous dd/mm vs mm/dd; Gender missing,check source format,193,Medium,Yes,02/05/2018
+E1193,Yuliia Rudenko,D07,Customer Support,Technical Support Specialist,37000.0,2020-08-29,Female,Lviv,Active,,Yes,Performance score missing,,194,Low,No,29/08/2020
+E1194,Maksym Rudenko,D05,IT,QA Engineer,51000.0,2024-08-03,Male,Kyiv,Active,,Yes,Ambiguous dd/mm vs mm/dd; Performance score missing,check source format,195,Medium,Yes,03/08/2024
+E1195,Anastasiia Savchenko,D05,IT,QA Engineer,60000.0,2023-05-01,Female,Kharkiv,Active,4,No,,,196,None,No,01.05.2023
+E1196,Kateryna Marchenko,D03,Finance,Finance Manager,88000.0,2020-10-19,Female,Kyiv,Active,3,Yes,Salary high outlier (review),,197,High,No,19.10.2020
+E1197,Taras Rudenko,D07,Customer Support,Customer Success Manager,47000.0,2025-08-15,Male,Kharkiv,Active,5,No,,,198,None,No,2025/08/15
+E1198,Tetiana Lysenko,D08,Legal,Legal Counsel,90000.0,2025-04-16,Not specified,Odesa,Active,4,Yes,Gender missing; Salary high outlier (review),,199,High,No,16.04.2025
+E1199,Oleksandr Moroz,D05,IT,System Administrator,54000.0,2019-02-13,Male,Dnipro,Active,2,No,,,200,None,No,02/13/2019

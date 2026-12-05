@@ -1,0 +1,9 @@
+"department_name","n_male","n_female","avg_salary_male","avg_salary_female","gap_pct"
+HR,7,10,75714.0,39900.0,47.3
+Legal,11,5,52900.0,47800.0,9.6
+Operations,7,9,38571.0,36444.0,5.5
+Sales,8,4,38833.0,38000.0,2.1
+Finance,4,4,66750.0,66250.0,0.7
+Customer Support,8,7,45000.0,45286.0,-0.6
+Marketing,6,3,35500.0,41667.0,-17.4
+IT,9,8,58889.0,93250.0,-58.3

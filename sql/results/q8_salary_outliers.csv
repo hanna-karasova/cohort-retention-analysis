@@ -1,0 +1,7 @@
+"employee_id","full_name","job_title","employment_status","salary","q1","q3","upper_fence","outlier_type"
+E1173,Nadiia Tkachenko,Data Analyst,Active,300000.0,37000.0,57000.0,87000.0,extreme high
+E1095,Ivan Kravchenko,Recruiter,Active,250000.0,37000.0,57000.0,87000.0,extreme high
+E1130,Viktoriia Lysenko,Software Engineer,Active,102000.0,37000.0,57000.0,87000.0,high
+E1002,Yurii Rudenko,Software Engineer,Active,91000.0,37000.0,57000.0,87000.0,high
+E1198,Tetiana Lysenko,Legal Counsel,Active,90000.0,37000.0,57000.0,87000.0,high
+E1196,Kateryna Marchenko,Finance Manager,Active,88000.0,37000.0,57000.0,87000.0,high
